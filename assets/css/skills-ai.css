@@ -39,3 +39,20 @@
 #skills .engines-group {
   min-height: 0;
 }
+
+/* 아이콘 hover 시 마우스 포인터 옆에 이름 표시 */
+.skill-tooltip {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.88);
+  border: 1px solid #12d640;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.2;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+}
