@@ -1,0 +1,41 @@
+/* ai.html 전용 스킬 영역 보정. 기존 style.css는 수정하지 않고 여기서만 덮어씁니다. */
+
+/* 고정 높이(230px) 때문에 내용이 박스 밖으로 넘치던 문제 해결 */
+#skills .skill-group {
+  height: auto;
+  min-height: 230px;
+}
+
+#skills .skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#skills .skill-chip {
+  padding: 5px 12px;
+  border: 1px solid #12d640;
+  border-radius: 16px;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+/* 학습 중인 기술은 점선으로 구분 */
+#skills .skill-chip.learning {
+  border-style: dashed;
+  border-color: rgba(18, 214, 64, 0.55);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+#skills .skill-subtitle {
+  color: #fff;
+  font-size: 14px;
+  margin: 14px 0 8px;
+  opacity: 0.85;
+}
+
+/* 아이콘만 있는 엔진 박스는 내용 높이에 맞춤 */
+#skills .engines-group {
+  min-height: 0;
+}
