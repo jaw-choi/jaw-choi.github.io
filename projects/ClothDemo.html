@@ -1,0 +1,196 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+
+    <title>Cloth Demo</title>
+    <meta content="" name="descriptison" />
+    <meta content="" name="keywords" />
+
+    <!-- Favicons -->
+    <link href="../assets/img/favicon.png" rel="icon" />
+    <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="../assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="../assets/vendor/icofont/icofont.min.css" rel="stylesheet" />
+    <link href="../assets/vendor/remixicon/remixicon.css" rel="stylesheet" />
+    <link
+      href="../assets/vendor/owl.carousel/assets/owl.carousel.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="../assets/vendor/boxicons/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link href="../assets/vendor/venobox/venobox.css" rel="stylesheet" />
+
+    <!-- Template Main CSS File -->
+    <link href="../assets/css/style.css" rel="stylesheet" />
+
+    <!-- =======================================================
+    * Template Name: Personal - v2.2.0
+    * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
+    * Author: BootstrapMade.com
+    * License: https://bootstrapmade.com/license/
+    ======================================================== -->
+    <script>
+      function toggleLanguage(language) {
+        // 현재 언어를 LocalStorage에 저장
+        localStorage.setItem('language', language);
+
+        // 모든 요소를 선택
+        const elements = document.querySelectorAll('[data-lang-en]');
+
+        elements.forEach((element) => {
+          // 선택한 언어에 따라 내용을 변경
+          if (language === 'ko') {
+            element.textContent = element.getAttribute('data-lang-ko');
+          } else if (language === 'en') {
+            element.textContent = element.getAttribute('data-lang-en');
+          }
+        });
+      }
+
+      // 페이지가 로드될 때 저장된 언어를 적용
+      document.addEventListener('DOMContentLoaded', () => {
+        const savedLanguage = localStorage.getItem('language') || 'en';
+        toggleLanguage(savedLanguage);
+      });
+    </script>
+  </head>
+
+  <body data-gr-c-s-loaded="false">
+    <!-- ======= Portfolio Details ======= -->
+    <main id="main">
+      <div id="portfolio-details" class="portfolio-details">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12 portfolio-info">
+              <br />
+              <h2 style="color: white">Cloth Demo (Unity)</h2>
+              <ul>
+                <li>
+                  <strong
+                    data-lang-en="Project Description"
+                    data-lang-ko="프로젝트 설명"
+                    >프로젝트 설명</strong
+                  >:
+                  <span
+                    data-lang-en="Cloth Demo Program with Cloth function of Unity"
+                    data-lang-ko="Unity의 Cloth 기능을 활용한 Cloth 데모 프로그램"
+                  >
+                    Unity의 Cloth 기능을 활용한 Cloth 데모 프로그램
+                  </span>
+                </li>
+              </ul>
+              <p>
+                <li
+                  data-lang-en="I created a simple demo using Unity 3D that implements the cloth function."
+                  data-lang-ko="Cloth 기능을 사용하여 Unity 3D를 활용해서 간단한 데모를 만들었습니다."
+                >
+                  Cloth 기능을 사용하여 Unity 3D를 활용해서 간단한 데모를
+                  만들었습니다.
+                </li>
+              </p>
+              <p>
+                <li
+                  data-lang-en="Changes could be seen by fixing the particles or adjusting the collision constructs values."
+                  data-lang-ko="Particle들을 고정 시키거나 collision constraints(정밀한 반응)값들을 조절하면서 변화를 관찰했습니다."
+                >
+                Particle들을 고정 시키거나 collision constraints(정밀한 반응)값들을 조절하면서 변화를 관찰했습니다.
+                </li>
+                <li
+                  data-lang-en="While adjusting values such as Cloth's stretching stiffness, bending stiffness, and damping, I observed how this value affects Cloth."
+                  data-lang-ko="Cloth의 stretching stiffness나 Bending Stiffness,damping 같은 값들을 조절 하면서 이 수치가 cloth에 어떤 영향을 주는지 관찰했습니다."
+                >
+                Cloth의 stretching stiffness나 Bending Stiffness,damping 같은 값들을 조절 하면서 이 수치가 cloth에 어떤 영향을 주는지 관찰했습니다.
+                </li>
+                
+                <li
+                data-lang-en="(stretching stiffness, Bending Stiffness and damping)"
+                data-lang-ko="(얼마나 늘어나는지,얼마나 휘는지, 얼마나 잘 변화하는지 등)"
+              >
+              (얼마나 늘어나는지,얼마나 휘는지, 얼마나 잘 변화하는지 등)
+                </li>
+              </p>
+
+              <!-- <p>
+                <li
+                  data-lang-en="While creating this demo, I thought it would be useful to implement logic that allows the AI to move to the main character via the shortest path when detected."
+                  data-lang-ko="이번 데모를 제작하며, AI가 메인 캐릭터를 발견했을 때 최단 거리로 이동하도록 하는 로직을 구현하는 데 활용하면 좋겠다는 생각이 들었습니다."
+                >
+                  이번 데모를 제작하며, AI가 메인 캐릭터를 발견했을 때 최단
+                  거리로 이동하도록 하는 로직을 구현하는 데 활용하면 좋겠다는
+                  생각이 들었습니다.
+                </li>
+              </p> -->
+              <p>
+                <div class="container">
+                  <div class="row">
+                      <div class="col-md-6 p-0">
+                          <img src="../assets/img/project/clothDemo1.png" class="img-fluid" alt="Image 1" width="100%" height="auto">
+                      </div>
+                      <div class="col-md-6 p-0">
+                          <img src="../assets/img/project/clothDemo2.png" class="img-fluid" alt="Image 2" width="100%" height="auto">
+                      </div>
+                  </div>
+              </div>
+              
+              </p>
+
+              <p>
+                <video width="100%" height="auto" controls>
+                  <source
+                    src="../assets/video/Clothes_demo.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- End Portfolio Details -->
+    </main>
+    <!-- End #main -->
+
+    <!-- Template Main JS File -->
+    <script src="../assets/js/main.js"></script>
+
+    <script>
+      if (window.self == window.top) {
+        (function (i, s, o, g, r, a, m) {
+          i['GoogleAnalyticsObject'] = r;
+          (i[r] =
+            i[r] ||
+            function () {
+              (i[r].q = i[r].q || []).push(arguments);
+            }),
+            (i[r].l = 1 * new Date());
+          (a = s.createElement(o)), (m = s.getElementsByTagName(o)[0]);
+          a.async = 1;
+          a.src = g;
+          m.parentNode.insertBefore(a, m);
+        })(
+          window,
+          document,
+          'script',
+          '//www.google-analytics.com/analytics.js',
+          'ga'
+        );
+        ga('create', 'UA-55234356-4', 'auto');
+        ga('send', 'pageview');
+      }
+    </script>
+  </body>
+</html>
