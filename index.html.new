@@ -1,0 +1,1291 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5BB8W2X');</script>
+  <!-- End Google Tag Manager -->
+  <link rel="icon" type="image/png" href="/favicon.png"/>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Jae Portfolio</title>
+  <meta content="" name="descriptison">
+  <meta content="" name="keywords">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/skill-tooltip.css" rel="stylesheet">
+
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-169007209-3"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'UA-169007209-3');
+  </script>
+
+<script>
+
+  function toggleLanguage(language) {
+    const resumeLink = document.getElementById('resume-link');
+    const resumeTitleLink = document.getElementById('resume-title-link');
+    const resumeUrl = language === 'ko'
+      ? resumeLink.getAttribute('data-lang-ko-href')
+      : resumeLink.getAttribute('data-lang-en-href');
+
+    localStorage.setItem('language', language);
+    document.documentElement.lang = language;
+    resumeLink.setAttribute('data-current-lang', language);
+
+    const elements = document.querySelectorAll('[data-lang-en]');
+
+    elements.forEach(element => {
+      if (language === 'ko') {
+        element.innerHTML  = element.getAttribute('data-lang-ko');
+      } else if (language === 'en') {
+        element.innerHTML  = element.getAttribute('data-lang-en');
+      }
+    });
+
+    resumeLink.href = resumeUrl;
+    if (resumeTitleLink) {
+      resumeTitleLink.href = resumeUrl;
+    }
+  }
+
+  // 페이지가 로드될 때 저장된 언어를 적용
+  document.addEventListener('DOMContentLoaded', () => {
+      const savedLanguage = localStorage.getItem('language') || 'ko';
+      toggleLanguage(savedLanguage);
+  });
+
+  function openResume(language) {
+    const resumeUrl = language === 'ko'
+      ? 'assets/Resume.pdf'
+      : 'assets/Resume_Jaewoo_Choi_English.pdf';
+    window.open(resumeUrl, '_blank');
+}
+
+</script>
+
+  <!-- =======================================================
+  * Template Name: Personal - v2.1.0
+  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body>
+  
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5BB8W2X"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <!-- ======= Header ======= -->
+  <header id="header" class="header-tops header-top">
+
+    <div class="container">
+
+      <h1><a href="index.html" data-lang-en="Jaewoo Choi" data-lang-ko="최재우">Jaewoo Choi</a></h1>
+      <h2 style="color:#fff">I'm <span class="typing" style="color:#12D640"></span></h2>
+      <nav class="nav-menu d-none d-lg-block">
+        <ul>
+          <li class="active"><a href="#portfolio"><span data-lang-en="Portfolio" data-lang-ko="포트폴리오">Portfolio</span></a></li>
+          <li><a href="ai.html"><span data-lang-en="AI Portfolio" data-lang-ko="AI 포트폴리오">AI 포트폴리오</span></a></li>
+          <li>
+            <a href="javascript:void(0)" role="button"><span data-lang-en="언어" data-lang-ko="Language">Language</span></a>
+            <ul class="dropdown">
+                <li><a href="javascript:void(0)" onclick="toggleLanguage('ko')"><span data-lang-en="Korean" data-lang-ko="한국어">Korean</span></a></li>
+                <li><a href="javascript:void(0)" onclick="toggleLanguage('en')"><span data-lang-en="English" data-lang-ko="영어">English</span></a></li>
+            </ul>
+        </li>
+
+        </ul>
+      </nav><!-- .nav-menu -->
+
+      <div class="social-links">
+          <a href="https://www.github.com/jaw-choi" target="_blank" class="github"><i class="bx bxl-github"></i></a>
+          <a href="https://learn-forever.tistory.com/" target="_blank" class="blog"><i class="bx bxl-blogger"></i></a>
+          <a href="https://jaw-choi.github.io/JWiki/" target="_blank" class="note"><i class="bx bxl-wikipedia"></i></a>
+          <a href="https://www.linkedin.com/in/jaw-choi" target="_blank" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://play.google.com/store/apps/developer?id=BeoMeo+Studio" target="_blank" class="google-play"><i class="bx bxl-play-store"></i></a>
+          <a href="https://apps.apple.com/kr/developer/hyunduk-seo/id1873688664" target="_blank" class="app-store"><i class="bx bxl-apple"></i></a>
+      </div>
+
+
+
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= About Section ======= -->
+  <section id="portfolio" class="about">
+
+    <!-- ======= About Me ======= -->
+    <div class="about-me container">
+
+      <div class="section-title">
+        <h2 data-lang-en="About" data-lang-ko="소개">About</h2>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-4" data-aos="fade-right">
+          <img src="assets/img/profile.jpg" class="img-fluid" alt="" style="max-width: 280px; width: 100%; display: block; margin: 0 auto;">
+        </div>
+        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
+
+          <div class="row">
+            <div class="col-lg-6">
+              <ul>
+                <li>
+                  <i class="icofont-rounded-right"></i>
+                  <strong data-lang-en="Phone:" data-lang-ko="전화번호:">Phone:</strong>
+                  <span data-lang-en="+1 206-228-3400" data-lang-ko="010-2776-2295">+1 206-228-3400</span>
+                  </li>
+
+              </ul>
+            </div>
+            <div class="col-lg-6">
+              <ul>
+                <li>
+                  <i class="icofont-rounded-right"></i>
+                  <strong data-lang-en="City:" data-lang-ko="주소:">City:</strong>
+                  <span data-lang-en="Seoul, Gwangjin-gu" data-lang-ko="서울특별시 광진구">Seoul, Gwangjin-gu</span>
+                  </li>
+                  <li>
+                    <i class="icofont-rounded-right"></i>
+                    <strong data-lang-en="Email:" data-lang-ko="이메일:">Email:</strong>
+                    <span data-lang-en="wod6983@gmail.com" data-lang-ko="wod6983@gmail.com">wod6983@gmail.com</span>
+                    </li>
+              </ul>
+            </div>
+          </div>
+          <p data-lang-en="I am a developer who has researched and studied game development. Through steady study of C++ and CS fundamentals, I've gained experience across Unity, Unreal, custom engine development, and graphics programming. Documenting the process of every project, step by step, has accumulated into who I am today."
+             data-lang-ko="게임 개발을 전문으로 연구하고 공부해온 개발자입니다. C++과 CS 기초를 꾸준히 공부하며 Unity, Unreal,<br> 자체 엔진, 그래픽스까지 다양한 경험을 쌓았습니다. 매 프로젝트의 과정을 기록해온 것들이 쌓여<br> 지금의 저를 만들었습니다.">
+            I am a developer who has researched and studied game development. Through steady study of C++ and CS fundamentals, I've gained experience across Unity, Unreal, custom engine development, and graphics programming. Documenting the process of every project, step by step, has accumulated into who I am today.
+          </p>
+
+          <div class="about-socials" data-aos="fade-up" data-aos-delay="100">
+            <div class="about-socials-header">
+              <span class="about-socials-eyebrow" data-lang-en="Profiles" data-lang-ko="소셜 프로필">Profiles</span>
+            </div>
+
+            <div class="about-social-grid">
+              <a href="https://www.github.com/jaw-choi" target="_blank" rel="noopener noreferrer" class="about-social-card">
+                <i class="bx bxl-github"></i>
+                <strong>GitHub</strong>
+              </a>
+
+              <a href="https://learn-forever.tistory.com/" target="_blank" rel="noopener noreferrer" class="about-social-card">
+                <i class="bx bxl-blogger"></i>
+                <strong>Blog</strong>
+              </a>
+
+              <a href="https://jaw-choi.github.io/JWiki/" target="_blank" rel="noopener noreferrer" class="about-social-card">
+                <i class="bx bxl-wikipedia"></i>
+                <strong>Note</strong>
+              </a>
+
+              <a href="https://www.linkedin.com/in/jaw-choi" target="_blank" rel="noopener noreferrer" class="about-social-card">
+                <i class="bx bxl-linkedin"></i>
+                <strong>LinkedIn</strong>
+              </a>
+
+              <a href="https://play.google.com/store/apps/developer?id=BeoMeo+Studio" target="_blank" rel="noopener noreferrer" class="about-social-card">
+                <i class="bx bxl-play-store"></i>
+                <strong>Google Play</strong>
+              </a>
+
+              <a href="https://apps.apple.com/kr/developer/hyunduk-seo/id1873688664" target="_blank" rel="noopener noreferrer" class="about-social-card">
+                <i class="bx bxl-apple"></i>
+                <strong>App Store</strong>
+              </a>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+
+    </div><!-- End About Me -->
+
+  </section><!-- End About Section -->
+
+
+
+  
+
+
+
+  
+
+
+
+<!-- Start Project Section -->
+<section id="projects" class="portfolio">
+  <div class="container">
+
+    <div class="section-title">
+      <h2 data-lang-en="Selected Projects" data-lang-ko="핵심 프로젝트">Selected Projects</h2>
+    </div>
+
+    <div class="project-list">
+      <article class="project-story">
+        <div class="row align-items-start">
+          <div class="col-lg-4">
+            <div class="project-media">
+              <img src="assets/img/project/JinEngine.png" alt="JinEngine gameplay">
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="project-header">
+              <h3 data-lang-en="Project GGD (JinEngine / C++ Custom Engine)" data-lang-ko="Project GGD (JinEngine / C++ 자체엔진)">Project GGD (JinEngine / C++ 자체엔진)</h3>
+              <p class="project-meta">
+                <span data-lang-en="Duration" data-lang-ko="기간">기간</span>: <span data-lang-en="2026.07 ~ Present" data-lang-ko="2026.07 ~ 현재">2026.07 ~ 현재</span>
+                <span class="meta-sep">|</span>
+                <span data-lang-en="Role" data-lang-ko="역할">역할</span>: <span data-lang-en="Gameplay Programmer / 4-person team" data-lang-ko="Gameplay 프로그래머 / 팀 프로젝트 (4명)">Gameplay 프로그래머 / 팀 프로젝트 (4명)</span>
+              </p>
+            </div>
+            <ul class="project-narrative-list">
+              <li><strong data-lang-en="Overview" data-lang-ko="프로젝트 소개">프로젝트 소개</strong>: <span data-lang-en="C++ custom-engine-based project; responsible for gameplay feature implementation and debugging" data-lang-ko="C++ 자체엔진 기반, 게임플레이 기능 구현과 디버깅을 담당">C++ 자체엔진 기반, 게임플레이 기능 구현과 디버깅을 담당</span></li>
+              <li><strong data-lang-en="Technical Focus" data-lang-ko="기술 초점">기술 초점</strong>: <span data-lang-en="Extending gameplay and UI systems on top of the existing C++ custom engine codebase" data-lang-ko="기존 C++ 자체엔진 코드베이스 위에서 게임플레이 및 UI 시스템 확장">기존 C++ 자체엔진 코드베이스 위에서 게임플레이 및 UI 시스템 확장</span></li>
+              <li>
+                <strong data-lang-en="Key Contributions" data-lang-ko="주요 기여">주요 기여</strong>
+                <ul style="list-style: disc; padding-left: 18px; margin-top: 6px;">
+                  <li><span data-lang-en="Implemented unit selling flow with 1/All sell mode and adjusted related command-card behavior" data-lang-ko="1개/전체 판매 모드가 포함된 유닛 판매 흐름 및 CommandCard 동작 구현">1개/전체 판매 모드가 포함된 유닛 판매 흐름 및 CommandCard 동작 구현</span></li>
+                  <li><span data-lang-en="Added pause/settings popup UI and connected ESC-based pause interaction" data-lang-ko="ESC 입력 기반 일시정지 및 설정 팝업 UI 구현">ESC 입력 기반 일시정지 및 설정 팝업 UI 구현</span></li>
+                  <li><span data-lang-en="Implemented round interest reward, early wave-skip flow, and item-card reroll logic" data-lang-ko="라운드 이자 보상, 조기 웨이브 스킵 흐름, 아이템 카드 리롤 로직 구현">라운드 이자 보상, 조기 웨이브 스킵 흐름, 아이템 카드 리롤 로직 구현</span></li>
+                  <li><span data-lang-en="Built unit synthesis flow: same-type unit slotting, probability calculation, result spawning, and failure reward handling" data-lang-ko="유닛 합성 흐름 구현: 같은 종류 유닛 슬롯 등록, 확률 계산, 결과 유닛 생성 및 실패 보상 처리">유닛 합성 흐름 구현: 같은 종류 유닛 슬롯 등록, 확률 계산, 결과 유닛 생성 및 실패 보상 처리</span></li>
+                  <li><span data-lang-en="Added hover tooltip, info/back navigation fixes, item UI updates, binary save data, and best-score NEW display" data-lang-ko="마우스 호버 툴팁, 정보창/뒤로가기 수정, 아이템 UI 개선, 바이너리 저장 데이터, 최고 점수 NEW 표시 구현">마우스 호버 툴팁, 정보창/뒤로가기 수정, 아이템 UI 개선, 바이너리 저장 데이터, 최고 점수 NEW 표시 구현</span></li>
+                </ul>
+              </li>
+              <li><strong data-lang-en="Tech Stack" data-lang-ko="기술 스택">기술 스택</strong>: <span data-lang-en="C++, JinEngine, Custom Engine" data-lang-ko="C++, JinEngine, 자체엔진">C++, JinEngine, 자체엔진</span></li>
+            </ul>
+            <details class="project-code">
+              <summary data-lang-en="Troubleshooting &amp; Lessons" data-lang-ko="문제 해결 / 배운 점">문제 해결 / 배운 점</summary>
+              <div class="project-note">
+                <p><strong data-lang-en="Issues &amp; Solutions" data-lang-ko="문제 해결">문제 해결</strong></p>
+                <ul class="project-narrative-list">
+                  <li><strong data-lang-en="Unit Synthesis State" data-lang-ko="유닛 합성 상태 관리">유닛 합성 상태 관리</strong>: <span data-lang-en="While adding synthesis on top of the existing unit selection and slot systems, temporary UI slots and actual field units could easily get out of sync. I separated same-type validation, slot registration/release, result spawning, and return-to-field flow to reduce state mismatch." data-lang-ko="기존 유닛 선택/슬롯 시스템 위에 합성 기능을 추가하며 임시 UI 슬롯과 실제 필드 유닛 상태가 어긋날 수 있는 문제 확인. 같은 종류 유닛 검증, 슬롯 등록/해제, 결과 유닛 생성, 필드 복귀 흐름을 분리해서 상태 불일치를 줄이도록 구현함">기존 유닛 선택/슬롯 시스템 위에 합성 기능을 추가하며 임시 UI 슬롯과 실제 필드 유닛 상태가 어긋날 수 있는 문제 확인. 같은 종류 유닛 검증, 슬롯 등록/해제, 결과 유닛 생성, 필드 복귀 흐름을 분리해서 상태 불일치를 줄이도록 구현함</span></li>
+                  <li><strong data-lang-en="Reward &amp; UI Flow" data-lang-ko="보상 및 UI 흐름">보상 및 UI 흐름</strong>: <span data-lang-en="For item reroll and early wave skip, I checked existing item, wave, and input flows first, then added duplicate-prevention logic, limited reroll counts, and wave-clear checks so the new UI did not break the current play loop." data-lang-ko="아이템 리롤과 조기 웨이브 스킵을 추가하며 기존 아이템, 웨이브, 입력 흐름을 먼저 확인. 중복 방지, 리롤 횟수 제한, 웨이브 클리어 판정을 연결해서 기존 플레이 루프를 해치지 않도록 구현함">아이템 리롤과 조기 웨이브 스킵을 추가하며 기존 아이템, 웨이브, 입력 흐름을 먼저 확인. 중복 방지, 리롤 횟수 제한, 웨이브 클리어 판정을 연결해서 기존 플레이 루프를 해치지 않도록 구현함</span></li>
+                </ul>
+                <p><strong data-lang-en="Lessons Learned" data-lang-ko="배운 점">배운 점</strong></p>
+                <ul class="project-narrative-list">
+                  <li data-lang-en="By joining a project already in development, I experienced a situation close to real production work: first understanding the existing engine structure, asking active developers about unclear ownership and intent, then implementing features inside the established flow." data-lang-ko="이미 개발 중인 프로젝트에 중간 합류하며 실제 현업에서도 자주 마주칠 수 있는 상황을 경험함. 기존 엔진 구조를 먼저 파악하고, 의도나 책임 범위가 불명확한 부분은 기존 개발자에게 질문하며 정해진 흐름 안에서 기능을 구현하는 과정 학습">이미 개발 중인 프로젝트에 중간 합류하며 실제 현업에서도 자주 마주칠 수 있는 상황을 경험함. 기존 엔진 구조를 먼저 파악하고, 의도나 책임 범위가 불명확한 부분은 기존 개발자에게 질문하며 정해진 흐름 안에서 기능을 구현하는 과정 학습</li>
+                  <li data-lang-en="I learned to inspect the engine and project by following initialization, update, rendering, input, object lifetime, UI state transitions, and save-data flow before changing code, instead of only looking at the feature file I needed to edit." data-lang-ko="기능 파일만 보는 것이 아니라 코드 수정 전 초기화, Update, Render, Input, 오브젝트 생명주기, UI 상태 전환, 저장 데이터 흐름을 따라가며 엔진 및 프로젝트 구조를 파악하는 방법을 학습함">기능 파일만 보는 것이 아니라 코드 수정 전 초기화, Update, Render, Input, 오브젝트 생명주기, UI 상태 전환, 저장 데이터 흐름을 따라가며 엔진 및 프로젝트 구조를 파악하는 방법을 학습함</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-story">
+        <div class="row align-items-start">
+          <div class="col-lg-4">
+            <div class="project-media">
+              <img src="assets/img/project/jarvis.svg" alt="JARVIS AI assistant architecture">
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="project-header">
+              <h3 data-lang-en="JARVIS (AI Voice Assistant / Python·LLM)" data-lang-ko="JARVIS (AI 음성 비서 / Python·LLM)">JARVIS (AI 음성 비서 / Python·LLM)</h3>
+              <p class="project-actions">
+                <a href="https://github.com/CCCR-TeamProj-01" target="_blank" rel="noopener noreferrer" data-lang-en="View on GitHub" data-lang-ko="GitHub 보기">GitHub 보기</a>
+              </p>
+              <p class="project-meta">
+                <span data-lang-en="Duration" data-lang-ko="기간">기간</span>: <span data-lang-en="2026.10" data-lang-ko="2026.10">2026.10</span>
+                <span class="meta-sep">|</span>
+                <span data-lang-en="Role" data-lang-ko="역할">역할</span>: <span data-lang-en="AI agent (voice · LLM command parsing) / 5-person team" data-lang-ko="AI 에이전트(음성·LLM 명령 해석) 담당 / 팀 프로젝트 (5명)">AI 에이전트(음성·LLM 명령 해석) 담당 / 팀 프로젝트 (5명)</span>
+              </p>
+            </div>
+            <ul class="project-narrative-list">
+              <li><strong data-lang-en="Why" data-lang-ko="프로젝트 배경">프로젝트 배경</strong>: <span data-lang-en="Instead of a chatbot that only answers questions, we aimed for an assistant that turns a spoken sentence into real PC work. Running natural language directly as OS commands is risky, since one misheard request could close every window, so the core challenge was connecting speech to actions safely through structured tool calls, allow-list checks, execution, and result tracking." data-lang-ko="질문에 답만 하는 챗봇이 아니라, 말 한마디를 실제 PC 작업으로 연결하는 실행형 비서를 만들고자 함. 자연어를 그대로 OS 명령으로 실행하면 한 번 잘못 알아들었을 때 창을 전부 닫는 등 위험하기 때문에, &#39;자연어 → 구조화된 도구 호출 → 허용 범위 검증 → 실행 → 결과 기록&#39; 단계로 안전하게 연결하는 것을 핵심 과제로 삼음">질문에 답만 하는 챗봇이 아니라, 말 한마디를 실제 PC 작업으로 연결하는 실행형 비서를 만들고자 함. 자연어를 그대로 OS 명령으로 실행하면 한 번 잘못 알아들었을 때 창을 전부 닫는 등 위험하기 때문에, &#39;자연어 → 구조화된 도구 호출 → 허용 범위 검증 → 실행 → 결과 기록&#39; 단계로 안전하게 연결하는 것을 핵심 과제로 삼음</span></li>
+              <li><strong data-lang-en="Technical Focus" data-lang-ko="기술 초점">기술 초점</strong>: <span data-lang-en="Hybrid command routing (rules first, LLM fallback) and allow-list-based tool execution" data-lang-ko="규칙 우선 + LLM 보조 하이브리드 명령 라우팅, 허용 목록 기반 도구 실행">규칙 우선 + LLM 보조 하이브리드 명령 라우팅, 허용 목록 기반 도구 실행</span></li>
+              <li>
+                <strong data-lang-en="Key Contributions" data-lang-ko="주요 기여">주요 기여</strong>
+                <ul style="list-style: disc; padding-left: 18px; margin-top: 6px;">
+                  <li><span data-lang-en="Built offline Vosk wake-word detection on the PC and sent only the spoken command to cloud STT, cutting cost and voice data leaving the device" data-lang-ko="오프라인 Vosk로 호출어를 PC 안에서 감지하고, 호출 이후 명령만 클라우드 STT로 보내 비용과 음성 데이터 외부 전송을 줄임">오프라인 Vosk로 호출어를 PC 안에서 감지하고, 호출 이후 명령만 클라우드 STT로 보내 비용과 음성 데이터 외부 전송을 줄임</span></li>
+                  <li><span data-lang-en="Implemented a hybrid router: clear commands handled by rules without the LLM, multi-step or context-dependent requests sent to LLM tool calling (19 tools)" data-lang-ko="확실한 명령은 규칙으로 LLM 없이 처리하고, 여러 명령이나 앞 대화 참조만 LLM 도구 호출(도구 19개)로 넘기는 하이브리드 라우터 구현">확실한 명령은 규칙으로 LLM 없이 처리하고, 여러 명령이나 앞 대화 참조만 LLM 도구 호출(도구 19개)로 넘기는 하이브리드 라우터 구현</span></li>
+                  <li><span data-lang-en="Built a 69-utterance evaluation set across 7 categories with automatic scoring of tool calls and response quality" data-lang-ko="7개 유형 69개 발화의 평가 세트와 도구 호출·답변 품질 자동 채점 구축">7개 유형 69개 발화의 평가 세트와 도구 호출·답변 품질 자동 채점 구축</span></li>
+                  <li><span data-lang-en="Added safety rules: allow-listed tools only, questions separated from actions, graceful close (WM_CLOSE) instead of kill, app install only after explicit approval via fixed WinGet IDs" data-lang-ko="허용 목록 도구만 실행, 질문과 실행 분리, 강제 종료 대신 정상 종료(WM_CLOSE), 명시적 승인 후 고정된 WinGet ID로만 앱 설치 등 안전 장치 구현">허용 목록 도구만 실행, 질문과 실행 분리, 강제 종료 대신 정상 종료(WM_CLOSE), 명시적 승인 후 고정된 WinGet ID로만 앱 설치 등 안전 장치 구현</span></li>
+                  <li><span data-lang-en="Separated CommandPlan (server) from CommandResult (client execution) and restored previous volume/mute state from real execution data for undo" data-lang-ko="CommandPlan(서버 계획)과 CommandResult(클라이언트 실행)를 분리하고, 실제 실행 전 상태를 저장해 볼륨·음소거 되돌리기 구현">CommandPlan(서버 계획)과 CommandResult(클라이언트 실행)를 분리하고, 실제 실행 전 상태를 저장해 볼륨·음소거 되돌리기 구현</span></li>
+                </ul>
+              </li>
+              <li><strong data-lang-en="Results" data-lang-ko="성과">성과</strong>: <span data-lang-en="Compared with LLM-only: accuracy 88% → 91%, average response 2.15 s → 0.85 s, tokens about 60% lower (69 test utterances) · 214 tests passing in CI" data-lang-ko="LLM만 쓸 때 대비 정확도 88% → 91%, 평균 응답 2.15초 → 0.85초, 토큰 약 60% 감소 (평가 발화 69개) · CI 테스트 214개 통과">LLM만 쓸 때 대비 정확도 88% → 91%, 평균 응답 2.15초 → 0.85초, 토큰 약 60% 감소 (평가 발화 69개) · CI 테스트 214개 통과</span></li>
+              <li><strong data-lang-en="Tech Stack" data-lang-ko="기술 스택">기술 스택</strong>: <span data-lang-en="Python, FastAPI, WebSocket, OpenAI API (gpt-4o-mini), Vosk, Google STT/TTS, Windows API, WinGet, GitHub Actions" data-lang-ko="Python, FastAPI, WebSocket, OpenAI API (gpt-4o-mini), Vosk, Google STT/TTS, Windows API, WinGet, GitHub Actions">Python, FastAPI, WebSocket, OpenAI API (gpt-4o-mini), Vosk, Google STT/TTS, Windows API, WinGet, GitHub Actions</span></li>
+            </ul>
+            <details class="project-code">
+              <summary data-lang-en="Troubleshooting &amp; Lessons" data-lang-ko="문제 해결 / 배운 점">문제 해결 / 배운 점</summary>
+              <div class="project-note">
+                <p><strong data-lang-en="Issues &amp; Solutions" data-lang-ko="문제 해결">문제 해결</strong></p>
+                <ul class="project-narrative-list">
+                  <li><strong data-lang-en="Wake-word misses &amp; false triggers" data-lang-ko="호출어 놓침·오인식">호출어 놓침·오인식</strong>: <span data-lang-en="Softly spoken endings were missed and similar words triggered the assistant. A diagnostic tool showed the causes (partial results, substring matching, no confidence check), so I switched to final results, whole-word matching, and a Vosk word-confidence threshold, and fixed a quiet microphone with software gain." data-lang-ko="끝소리를 약하게 말하면 놓치고 비슷한 말에도 호출되는 문제. 진단 도구로 중간 결과 판정·글자 포함 검사·확신도 미확인이 원인임을 찾고, 확정 결과·단어 단위 일치·Vosk 단어 확신도 기준으로 판정 방식을 바꿈. 작은 마이크 입력은 소프트웨어 증폭으로 해결">끝소리를 약하게 말하면 놓치고 비슷한 말에도 호출되는 문제. 진단 도구로 중간 결과 판정·글자 포함 검사·확신도 미확인이 원인임을 찾고, 확정 결과·단어 단위 일치·Vosk 단어 확신도 기준으로 판정 방식을 바꿈. 작은 마이크 입력은 소프트웨어 증폭으로 해결</span></li>
+                  <li><strong data-lang-en="Questions treated as actions" data-lang-ko="질문을 실행으로 오인">질문을 실행으로 오인</strong>: <span data-lang-en="&quot;Is Notepad on?&quot; opened Notepad because it contained the verb for &quot;turn on&quot;. I classify status questions as app_status before action matching, so questions only report state." data-lang-ko="&quot;메모장 켜져 있어?&quot;가 &#39;켜&#39;라는 글자 때문에 앱을 새로 실행하던 문제. 상태 질문을 app_status로 먼저 분류하고 실행 판별을 그 뒤에 두어 질문에는 상태만 답하도록 수정">&quot;메모장 켜져 있어?&quot;가 &#39;켜&#39;라는 글자 때문에 앱을 새로 실행하던 문제. 상태 질문을 app_status로 먼저 분류하고 실행 판별을 그 뒤에 두어 질문에는 상태만 답하도록 수정</span></li>
+                  <li><strong data-lang-en="Ambiguous &quot;be quiet&quot;" data-lang-ko="&quot;조용히 해줘&quot;의 모호함">&quot;조용히 해줘&quot;의 모호함</strong>: <span data-lang-en="It was unclear whether it meant muting the whole PC or stopping JARVIS from talking. I split JARVIS TTS control from Windows system mute so one phrase cannot silence the entire PC." data-lang-ko="PC 전체 음소거인지 자비스가 말을 멈추라는 뜻인지 모호한 문제. 자비스 TTS 응답 제어와 Windows 시스템 음소거를 분리해 한 표현이 PC 전체 소리를 끄는 오작동을 막음">PC 전체 음소거인지 자비스가 말을 멈추라는 뜻인지 모호한 문제. 자비스 TTS 응답 제어와 Windows 시스템 음소거를 분리해 한 표현이 PC 전체 소리를 끄는 오작동을 막음</span></li>
+                  <li><strong data-lang-en="LLM tool-call protocol error" data-lang-ko="LLM tool call 프로토콜 오류">LLM tool call 프로토콜 오류</strong>: <span data-lang-en="OpenAI returned 400 when a tool result remained in history without the assistant tool_calls message that requested it. I validate role order before sending history and drop orphaned tool messages." data-lang-ko="대화 이력에 tool 결과만 남고 이를 요청한 assistant의 tool_calls가 빠지면 OpenAI가 400 오류를 반환. LLM 전달 전에 역할 순서를 검증하고 짝이 없는 tool 메시지를 제외하도록 보완">대화 이력에 tool 결과만 남고 이를 요청한 assistant의 tool_calls가 빠지면 OpenAI가 400 오류를 반환. LLM 전달 전에 역할 순서를 검증하고 짝이 없는 tool 메시지를 제외하도록 보완</span></li>
+                </ul>
+                <p><strong data-lang-en="Lessons Learned" data-lang-ko="배운 점">배운 점</strong></p>
+                <ul class="project-narrative-list">
+                  <li data-lang-en="An LLM is a component with cost, latency, and variance, not a default. Measuring showed rules for clear commands plus the LLM for ambiguous ones beat LLM-only on accuracy, speed, and tokens." data-lang-ko="LLM은 기본값이 아니라 비용·지연·결과 변동이 있는 부품이라는 점을 배움. 확실한 명령은 규칙, 애매한 명령만 LLM에 맡기는 구조가 정확도·속도·토큰 모두에서 LLM만 쓰는 방식보다 낫다는 것을 직접 측정으로 확인함">LLM은 기본값이 아니라 비용·지연·결과 변동이 있는 부품이라는 점을 배움. 확실한 명령은 규칙, 애매한 명령만 LLM에 맡기는 구조가 정확도·속도·토큰 모두에서 LLM만 쓰는 방식보다 낫다는 것을 직접 측정으로 확인함</li>
+                  <li data-lang-en="&quot;It works&quot; needs numbers. Accuracy dropped from 98% on 40 easy sentences to 77% on realistic speech, and the evaluation set exposed a dangerous failure where &quot;delete all todos&quot; ran and replied &quot;done&quot;." data-lang-ko="&quot;잘 된다&quot;는 수치로 말해야 한다는 것을 배움. 쉬운 문장 40개에서 98%였던 정확도가 현실적인 발화에서는 77%로 떨어졌고, &quot;할 일 전부 삭제해줘&quot;를 그대로 실행하고 &quot;완료했어요&quot;라고 답하는 위험한 실패도 평가 세트 덕분에 발견함">&quot;잘 된다&quot;는 수치로 말해야 한다는 것을 배움. 쉬운 문장 40개에서 98%였던 정확도가 현실적인 발화에서는 77%로 떨어졌고, &quot;할 일 전부 삭제해줘&quot;를 그대로 실행하고 &quot;완료했어요&quot;라고 답하는 위험한 실패도 평가 세트 덕분에 발견함</li>
+                  <li data-lang-en="Safety does not have to mean asking the user every time. Confirmation prompts slowed every command, so I moved safety into how actions run (graceful close, allow-lists) and what happens after (notices, undo)." data-lang-ko="안전장치가 꼭 매번 묻는 방식일 필요는 없다는 것을 배움. 모든 실행을 확인받자 대화가 느려져서, 안전은 실행 방식(정상 종료, 허용 목록)과 사후 수단(알림, 되돌리기)으로 옮기고 확인 질문은 최소화함">안전장치가 꼭 매번 묻는 방식일 필요는 없다는 것을 배움. 모든 실행을 확인받자 대화가 느려져서, 안전은 실행 방식(정상 종료, 허용 목록)과 사후 수단(알림, 되돌리기)으로 옮기고 확인 질문은 최소화함</li>
+                  <li data-lang-en="In a five-person team developing in parallel, I connected modules through adapters and agreed message contracts without editing teammates' code, and marked unregistered tools as [simulation] instead of faking success." data-lang-ko="5명이 동시에 개발하는 환경에서 다른 팀원 코드를 고치지 않고 어댑터와 명세 기반 메시지로 연결하는 협업 방식을 익힘. 아직 연결되지 않은 기능은 가짜 성공 대신 [시뮬레이션]으로 표시해 결과를 정직하게 보고함">5명이 동시에 개발하는 환경에서 다른 팀원 코드를 고치지 않고 어댑터와 명세 기반 메시지로 연결하는 협업 방식을 익힘. 아직 연결되지 않은 기능은 가짜 성공 대신 [시뮬레이션]으로 표시해 결과를 정직하게 보고함</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-story">
+        <div class="row align-items-start">
+          <div class="col-lg-4">
+            <div class="project-media">
+              <iframe
+                src="https://www.youtube.com/embed/iiZ_vesmd48"
+                title="LTF gameplay"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                style="width: 100%; aspect-ratio: 16 / 9;">
+              </iframe>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="project-header">
+              <h3 data-lang-en="LTF (Unreal)" data-lang-ko="LTF (Unreal)">LTF (Unreal)</h3>
+              <p class="project-meta">
+                <span data-lang-en="Duration" data-lang-ko="기간">기간</span>: <span data-lang-en="2026.06.10 ~ 2026.07.13" data-lang-ko="2026.06.10 ~ 2026.07.13">2026.06.10 ~ 2026.07.13</span>
+                <span class="meta-sep">|</span>
+                <span data-lang-en="Role" data-lang-ko="역할">역할</span>: <span data-lang-en="Combat System / Gameplay Programmer / 5-person team" data-lang-ko="Gameplay 프로그래머 / 팀 프로젝트 (5인)">Gameplay 프로그래머 / 팀 프로젝트 (5인)</span>
+              </p>
+            </div>
+            <ul class="project-narrative-list">
+              <li><strong data-lang-en="Overview" data-lang-ko="프로젝트 소개">프로젝트 소개</strong>: <span data-lang-en="1st-place winner in the final team project: a 5-person TFT-like auto-battler built with Unreal Engine 5.6, Dedicated Server, and GAS; implemented the core loop from lobby, shared draft, shop, placement, combat, creep rounds, to final result" data-lang-ko="최종 팀 프로젝트 1등 수상작<br>Unreal Engine 5.6, Dedicated Server, GAS 기반 5인 팀 TFT 모작 오토배틀러 프로젝트.<br> 로비, 공동 선택, 상점, 배치, 전투, 크립 라운드, 최종 승패까지 핵심 루프 구현">최종 팀 프로젝트 1등 수상작<br>Unreal Engine 5.6, Dedicated Server, GAS 기반 5인 팀 TFT 모작 오토배틀러 프로젝트. 로비, 공동 선택, 상점, 배치, 전투, 크립 라운드, 최종 승패까지 핵심 루프 구현</span></li>
+              <li><strong data-lang-en="Technical Focus" data-lang-ko="기술 초점">기술 초점</strong>: <span data-lang-en="Unit combat FSM, GAS-based champion skills, HexTile movement/pathfinding, creep round system" data-lang-ko="유닛 전투 FSM, GAS 기반 챔피언 스킬, HexTile 이동 및 경로 탐색, 크립 라운드 시스템 구현">유닛 전투 FSM, GAS 기반 챔피언 스킬, HexTile 이동 및 경로 탐색, 크립 라운드 시스템 구현</span></li>
+              <li>
+                <strong data-lang-en="Key Features" data-lang-ko="주요 기능">주요 기능</strong>
+                <ul style="list-style: disc; padding-left: 18px; margin-top: 6px;">
+                  <li><span data-lang-en="FSM-based unit combat flow: search, target selection, range check, movement, attack, skill cast, and death" data-lang-ko="FSM 기반 유닛 전투 흐름 구현: 탐색, 타깃 선정, 사거리 판정, 이동, 공격, 스킬 사용, 사망">FSM 기반 유닛 전투 흐름 구현: 탐색, 타깃 선정, 사거리 판정, 이동, 공격, 스킬 사용, 사망</span></li>
+                  <li><span data-lang-en="GAS attack pipeline separated animation and hit validation through GA_Attack → GA_AttackHitCheck" data-lang-ko="GA_Attack → GA_AttackHitCheck 구조로 공격 연출과 실제 타격 판정을 분리한 GAS 공격 파이프라인 구현">GA_Attack → GA_AttackHitCheck 구조로 공격 연출과 실제 타격 판정을 분리한 GAS 공격 파이프라인 구현</span></li>
+                  <li><span data-lang-en="Implemented 20+ champion skills including projectiles, dash, teleport, airborne, stun, healing, shields, buffs, and multi-target attacks" data-lang-ko="투사체, 돌진, 순간이동, 에어본, 기절, 회복, 보호막, 버프, 다중 타깃 등 챔피언 스킬 20종 이상 구현">투사체, 돌진, 순간이동, 에어본, 기절, 회복, 보호막, 버프, 다중 타깃 등 챔피언 스킬 20종 이상 구현</span></li>
+                  <li><span data-lang-en="HexTile BFS pathfinding with tile occupancy, move request arbitration, and repath handling" data-lang-ko="HexTile 기반 BFS 경로 탐색, 타일 점유 처리, 이동 요청 중재 및 재경로 계산 구현">HexTile 기반 BFS 경로 탐색, 타일 점유 처리, 이동 요청 중재 및 재경로 계산 구현</span></li>
+                </ul>
+              </li>
+              <li><strong data-lang-en="Tech Stack" data-lang-ko="기술 스택">기술 스택</strong>: <span data-lang-en="Unreal Engine 5.6, C++, Blueprint, GAS, Dedicated Server, DataTable, Primary Data Asset, Gameplay Tag/Effect/Event, BFS" data-lang-ko="Unreal Engine 5.6, C++, Blueprint, GAS, Dedicated Server, DataTable, Primary Data Asset, Gameplay Tag/Effect/Event, BFS">Unreal Engine 5.6, C++, Blueprint, GAS, Dedicated Server, DataTable, Primary Data Asset, Gameplay Tag/Effect/Event, BFS</span></li>
+            </ul>
+            <details class="project-code">
+              <summary data-lang-en="Troubleshooting" data-lang-ko="트러블슈팅">트러블슈팅</summary>
+              <div class="project-note">
+                <p><strong data-lang-en="Issues &amp; Solutions" data-lang-ko="문제 해결">문제 해결</strong></p>
+                <ul class="project-narrative-list">
+                  <li><strong>Dedicated Server FX</strong>: <span data-lang-en="Separated server-authoritative hit processing from client-side visual effects with HasAuthority(), preventing duplicated attack effects" data-lang-ko="HasAuthority() 조건 분기로 서버의 공격 판정과 클라이언트의 시각 효과 실행을 분리해 공격 이펙트 중복 재생 문제 해결">HasAuthority() 조건 분기로 서버의 공격 판정과 클라이언트의 시각 효과 실행을 분리해 공격 이펙트 중복 재생 문제 해결</span></li>
+                  <li><strong>HexTile Lookup</strong>: <span data-lang-en="Replaced linear tile searches with a coordinate-to-index Map and cached tile distances, improving lookup complexity from O(N) to average O(1)" data-lang-ko="좌표 기반 타일 인덱스 Map과 거리 캐시를 도입해 타일 조회 구조를 O(N) 선형 탐색에서 평균 O(1) 해시 조회 방식으로 개선">좌표 기반 타일 인덱스 Map과 거리 캐시를 도입해 타일 조회 구조를 O(N) 선형 탐색에서 평균 O(1) 해시 조회 방식으로 개선</span></li>
+                  <li><strong>Tile Occupancy</strong>: <span data-lang-en="Centralized move requests in CombatManager and resolved conflicts by request order and movement speed, preventing multiple units from occupying the same tile" data-lang-ko="CombatManager가 이동 요청을 수집하고 요청 순서와 이동 속도 기준으로 승인, 대기, 재경로를 처리해 동일 타일 점유 충돌 해결">CombatManager가 이동 요청을 수집하고 요청 순서와 이동 속도 기준으로 승인, 대기, 재경로를 처리해 동일 타일 점유 충돌 해결</span></li>
+                </ul>
+                <p><strong data-lang-en="Lessons Learned" data-lang-ko="배운 점">배운 점</strong></p>
+                <ul class="project-narrative-list">
+                  <li data-lang-en="A combat system with many units acting at once needs clear responsibility boundaries and centralized coordination more than isolated feature logic" data-lang-ko="다수 유닛이 동시에 판단하고 이동하는 전투 시스템에서는 개별 기능보다 시스템 간 책임 분리와 중앙 관리 구조가 중요하다는 점">다수 유닛이 동시에 판단하고 이동하는 전투 시스템에서는 개별 기능보다 시스템 간 책임 분리와 중앙 관리 구조가 중요하다는 점</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-story">
+        <div class="row align-items-start">
+          <div class="col-lg-4">
+            <div class="project-media">
+              <iframe
+                src="https://www.youtube.com/embed/AnUZnEjQzKU"
+                title="Console Vampire Survivors-like demo"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                style="width: 100%; aspect-ratio: 16 / 9;">
+              </iframe>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="project-header">
+              <h3 data-lang-en="Console Vampire Survivors-like (C++ Custom Engine)" data-lang-ko="콘솔 뱀서라이크 (C++ 자체엔진)">콘솔 뱀서라이크 (C++ 자체엔진)</h3>
+              <p class="project-actions">
+                <a href="https://github.com/jaw-choi/Wanted4_ShootingGame" target="_blank" rel="noopener noreferrer" data-lang-en="View on GitHub" data-lang-ko="GitHub 보기">GitHub 보기</a>
+                <span class="meta-sep">|</span>
+                <a href="https://learn-forever.tistory.com/27" target="_blank" rel="noopener noreferrer" data-lang-en="Read retrospective" data-lang-ko="회고록 보기">회고록 보기</a>
+                <span class="meta-sep">|</span>
+                <a href="https://drive.google.com/file/d/1bTYL1Y0mEguWPP76Oszhcslrt0k9Cr_A/view?usp=sharing" data-lang-en="View dev logs" data-lang-ko="개발 기록 보기">개발 기록 보기</a>
+              </p>
+              <p class="project-meta">
+                <span data-lang-en="Duration" data-lang-ko="기간">기간</span>: <span data-lang-en="2026-02-05 ~ 2026-02-11" data-lang-ko="2026.02.05 ~ 2026.02.11">2026.02.05 ~ 2026.02.11</span>
+                <span class="meta-sep">|</span>
+                <!-- <span data-lang-en="Role/Team" data-lang-ko="역할/팀">역할/팀</span>:  -->
+                <span data-lang-en="Solo Project" data-lang-ko="개인 프로젝트">개인 프로젝트</span>
+              </p>
+            </div>
+            <ul class="project-narrative-list">
+              <li><strong data-lang-en="Project Focus" data-lang-ko="프로젝트 초점">프로젝트 초점</strong>: <span data-lang-en="One-week implementation sprint from idea validation to playable prototype" data-lang-ko="아이디어 검증부터 플레이 가능한 프로토타입까지 1주 스프린트 진행">아이디어 검증부터 플레이 가능한 프로토타입까지 1주 스프린트 진행</span></li>
+              <li><strong data-lang-en="What I Want to Highlight" data-lang-ko="강조 포인트">강조 포인트</strong>: <span data-lang-en="Technical implementation and keeping development logs throughout the build" data-lang-ko="기술 구현 및 개발 간 기록 남기기">기술 구현 및 개발 간 기록 남기기</span></li>
+              <li><strong data-lang-en="Tech Stack" data-lang-ko="기술 스택">기술 스택</strong>: <span data-lang-en="Custom Engine, C++" data-lang-ko="자체 엔진, C++">자체 엔진, C++</span></li>
+            </ul>
+            <details class="project-code">
+              <summary data-lang-en="Show notes" data-lang-ko="기록 보기">기록 보기 </summary>
+              <div class="project-note">
+                <p><strong data-lang-en="Issues &amp; Solutions" data-lang-ko="문제 해결">문제 해결</strong></p>
+                <ul class="project-narrative-list">
+                  <li><strong>Object Pooling</strong>: <span data-lang-en="prewarm caused infinite memory growth → fixed by separating GameLevel hasBeginPlay to guarantee single initialization" data-lang-ko="prewarm 후 메모리 무한 증가 → GameLevel hasBeginPlay 분리로 초기화 1회 보장">prewarm 후 메모리 무한 증가 → GameLevel hasBeginPlay 분리로 초기화 1회 보장</span></li>
+                  <li><strong>Quadtree</strong>: <span data-lang-en="memory errors and missed collisions after switch → active object filtering + Query flow restructure" data-lang-ko="전환 후 메모리 에러/충돌 누락 → 활성 객체 필터링 + Query 흐름 재정리">전환 후 메모리 에러/충돌 누락 → 활성 객체 필터링 + Query 흐름 재정리</span></li>
+                </ul>
+                <p><strong data-lang-en="Lessons Learned" data-lang-ko="배운 점">배운 점</strong></p>
+                <ul class="project-narrative-list">
+                  <li data-lang-en="Engine-loop-level debugging perspective" data-lang-ko="엔진 루프 관점 디버깅 역량 강화">엔진 루프 관점 디버깅 역량 강화</li>
+                  <li data-lang-en="Accumulated fundamental issue cases: normalization, casting, const, linking" data-lang-ko="정규화/형변환/const/링킹 등 기본기 이슈 케이스 축적">정규화/형변환/const/링킹 등 기본기 이슈 케이스 축적</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-story">
+        <div class="row align-items-start">
+          <div class="col-lg-4">
+            <div class="project-media">
+              <iframe
+                src="https://www.youtube.com/embed/zU1Q5-j0sec"
+                title="Rolling Snow gameplay"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                style="width: 100%; aspect-ratio: 16 / 9;">
+              </iframe>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="project-header">
+              <h3 data-lang-en="Rolling Snow (Unity)" data-lang-ko="눈덩이를 굴려라 (Unity)">눈덩이를 굴려라 (Unity)</h3>
+              <p class="project-actions">
+                <a href="https://github.com/jaw-choi/RollSnow" target="_blank" rel="noopener noreferrer" data-lang-en="Read retrospective" data-lang-ko="GitHub">GitHub</a>
+                <span class="meta-sep">|</span>
+                <a href="https://play.google.com/store/apps/details?id=com.BeoMeoStudio.RollingSnow" target="_blank" rel="noopener noreferrer" data-lang-en="View on Google Play" data-lang-ko="Android">Android</a>
+                <span class="meta-sep">|</span>
+                <a href="https://apps.apple.com/kr/app/%EB%88%88%EB%8D%A9%EC%9D%B4%EB%A5%BC-%EA%B5%B4%EB%A0%A4%EB%9D%BC/id6760607408" target="_blank" rel="noopener noreferrer" data-lang-en="View on App Store" data-lang-ko="iOS">iOS</a>
+                <span class="meta-sep">|</span>
+                <a href="https://docs.google.com/document/d/1YPiJC-jAsqY-F9QeTc06ZTAMeMrVicWY7ikHiCX3Chs/edit?usp=sharing" target="_blank" rel="noopener noreferrer" data-lang-en="Read retrospective" data-lang-ko="개발 기록">개발 기록</a>
+              </p>
+              <p class="project-meta">
+                <span data-lang-en="Duration" data-lang-ko="기간">기간</span>: <span data-lang-en="2025-12 ~ 2026-03" data-lang-ko="2025.12 ~ 2026-03">2025.12 ~ 2026-03</span>
+                <span class="meta-sep">|</span>
+                <span data-lang-en="Role/Team" data-lang-ko="역할/팀">역할/팀</span>: <span data-lang-en="Game Programmer / 2-person team" data-lang-ko="게임 프로그래머 / 2인 팀">게임 프로그래머 / 2인 팀</span>
+              </p>
+            </div>
+            <ul class="project-narrative-list">
+              <li><strong data-lang-en="Core Challenge" data-lang-ko="핵심 과제">핵심 과제</strong>: <span data-lang-en="Customized the entire process from development completion to release myself; design work was handled with outside support" data-lang-ko="개발 완료 후 출시까지 전 과정을 직접 커스터마이징하였고, 디자인은 외부 지원을 받아 처리">개발 완료 후 출시까지 전 과정을 직접 커스터마이징하였고, 디자인은 외부 지원을 받아 처리</span></li>
+              <li><strong data-lang-en="Release Outcome" data-lang-ko="출시 결과">출시 결과</strong>: <span data-lang-en="Store release completed; ranking system design in progress" data-lang-ko="스토어 출시 완료, 랭킹 시스템 설계중">스토어 출시 완료, 랭킹 시스템 설계중</span></li>
+              <li><strong data-lang-en="Tech Stack" data-lang-ko="기술 스택">기술 스택</strong>: <span data-lang-en="Unity, C#, Figma" data-lang-ko="Unity, C#, Figma">Unity, C#, Figma</span></li>
+            </ul>
+            <details class="project-code">
+              <summary data-lang-en="Release Pipeline Notes" data-lang-ko="출시 관련 정리">출시 관련 정리</summary>
+              <div class="release-summary">
+                <!-- <h4 class="release-headline" data-lang-en="Impact-focused" data-lang-ko="성과 중심">성과 중심</h4> -->
+                <!-- <div class="keyword-groups">
+                  <div class="keyword-group">
+                    <span class="keyword-label" data-lang-en="Focus" data-lang-ko="핵심">핵심</span>
+                    <div class="keyword-pills">
+                      <span class="keyword-pill" data-lang-en="Release reliability" data-lang-ko="릴리즈 안정성">릴리즈 안정성</span>
+                      <span class="keyword-pill" data-lang-en="Collaboration flow" data-lang-ko="협업 흐름">협업 흐름</span>
+                      <span class="keyword-pill" data-lang-en="Execution speed" data-lang-ko="실행 속도">실행 속도</span>
+                    </div>
+                  </div>
+                  <div class="keyword-group">
+                    <span class="keyword-label" data-lang-en="Impact" data-lang-ko="성과">성과</span>
+                    <div class="keyword-pills">
+                      <span class="keyword-pill" data-lang-en="Fewer release mistakes" data-lang-ko="배포 실수 감소">배포 실수 감소</span>
+                      <span class="keyword-pill" data-lang-en="Faster patch response" data-lang-ko="패치 대응 속도 향상">패치 대응 속도 향상</span>
+                      <span class="keyword-pill" data-lang-en="Reduced handoff noise" data-lang-ko="전달 비용 감소">전달 비용 감소</span>
+                    </div>
+                  </div>
+                </div> -->
+
+                <div class="impact-table-wrap">
+                  <table class="impact-table">
+                    <thead>
+                      <tr>
+                        <th data-lang-en="Area" data-lang-ko="구분">구분</th>
+                        <th data-lang-en="Problem" data-lang-ko="기존 방식 (Problem)">기존 방식 (Problem)</th>
+                        <th data-lang-en="Solution" data-lang-ko="개선 후 (Solution)">개선 후 (Solution)</th>
+                        <th data-lang-en="Impact" data-lang-ko="성과 (Impact)">성과 (Impact)</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td rowspan="2" data-lang-en="UI Workflow" data-lang-ko="UI 워크플로우">UI 워크플로우</td>
+                        <td data-lang-en="Manual UI handoffs increased." data-lang-ko="디자인 시안 반영 수작업 증가.">디자인 시안 반영 수작업 증가.</td>
+                        <td data-lang-en="Adopted a Figma→Unity plugin flow." data-lang-ko="Figma→Unity 플러그인 도입.">Figma→Unity 플러그인 도입.</td>
+                        <td data-lang-en="Faster UI delivery." data-lang-ko="UI 반영 속도 개선.">UI 반영 속도 개선.</td>
+                      </tr>
+                      <tr>
+                        <td data-lang-en="Naming rules were inconsistent." data-lang-ko="네이밍 규칙 불일치.">네이밍 규칙 불일치.</td>
+                        <td data-lang-en="Standardized UI naming by usage (e.g., Button_*)." data-lang-ko="UI 네이밍 규칙 표준화 (예: Button_*).">UI 네이밍 규칙 표준화 (예: Button_*).</td>
+                        <td data-lang-en="Fewer coordination errors." data-lang-ko="협업 노이즈 최소화.">협업 노이즈 최소화.</td>
+                      </tr>
+                      <tr>
+                        <td rowspan="2" data-lang-en="Release Ops" data-lang-ko="릴리즈 운영">릴리즈 운영</td>
+                        <td data-lang-en="Release checks focused on debug environments." data-lang-ko="디버그 중심 검증 습관.">디버그 중심 검증 습관.</td>
+                        <td data-lang-en="Separated dev and release checklists." data-lang-ko="개발/릴리즈 체크리스트 분리.">개발/릴리즈 체크리스트 분리.</td>
+                        <td data-lang-en="Fewer release mistakes." data-lang-ko="배포 실수 감소.">배포 실수 감소.</td>
+                      </tr>
+                      <tr>
+                        <td data-lang-en="Versioning rules were unclear." data-lang-ko="버전 관리 기준 부재.">버전 관리 기준 부재.</td>
+                        <td data-lang-en="Standardized version name and code rules." data-lang-ko="버전명·코드 규칙 정리.">버전명·코드 규칙 정리.</td>
+                        <td data-lang-en="Faster patch response." data-lang-ko="패치 대응 속도 향상.">패치 대응 속도 향상.</td>
+                      </tr>
+                      <tr>
+                        <td rowspan="3" data-lang-en="Monetization & Console" data-lang-ko="수익화·콘솔">수익화·콘솔</td>
+                        <td data-lang-en="Ad calls failed." data-lang-ko="광고 호출 실패.">광고 호출 실패.</td>
+                        <td data-lang-en="Verified ad load states before calls." data-lang-ko="광고 로드 확인 후 호출.">광고 로드 확인 후 호출.</td>
+                        <td data-lang-en="Improved ad stability." data-lang-ko="광고 안정성 개선.">광고 안정성 개선.</td>
+                      </tr>
+                      <tr>
+                        <td data-lang-en="Console settings were incomplete." data-lang-ko="콘솔 설정 항목 대응 부족.">콘솔 설정 항목 대응 부족.</td>
+                        <td data-lang-en="Completed console policy items." data-lang-ko="콘솔 정책 항목 정리.">콘솔 정책 항목 정리.</td>
+                        <td data-lang-en="Lowered review risk." data-lang-ko="심사 리스크 감소.">심사 리스크 감소.</td>
+                      </tr>
+                      <!-- <tr>
+                        <td></td>
+                        <td data-lang-en="Added fallback flows for ad failures." data-lang-ko="실패 대응 플로우 추가.">실패 대응 플로우 추가.</td>
+                        <td></td>
+                      </tr> -->
+                    </tbody>
+                  </table>
+                </div>
+
+                <div class="action-block">
+                  <h5 data-lang-en="Action" data-lang-ko="Action">Action</h5>
+                  <ul class="project-narrative-list">
+                    <li data-lang-en="Run release-first validation with a dedicated checklist." data-lang-ko="릴리즈 기준 체크리스트로 검증 루틴 운영.">릴리즈 기준 체크리스트로 검증 루틴 운영.</li>
+                    <li data-lang-en="Standardize UI naming and component wiring rules for handoffs." data-lang-ko="UI 네이밍·컴포넌트 연결 규칙 표준화.">UI 네이밍·컴포넌트 연결 규칙 표준화.</li>
+                    <li data-lang-en="Align Play Console/AdMob settings per environment and verify load state before calls." data-lang-ko="환경별 Console/AdMob 설정 정렬, 광고 로드 확인 후 호출.">환경별 Console/AdMob 설정 정렬, 광고 로드 확인 후 호출.</li>
+                    <li data-lang-en="Maintain per-version change logs and patch-response templates." data-lang-ko="버전별 변경 로그·패치 대응 템플릿 운영.">버전별 변경 로그·패치 대응 템플릿 운영.</li>
+                  </ul>
+                </div>
+
+              </div>
+            </details>
+            <details class="project-code">
+              <summary data-lang-en="Technical Architecture Diagram" data-lang-ko="기술 아키텍처 도식화">기술 아키텍처 도식화</summary>
+              <div class="architecture-diagram">
+                <div class="architecture-grid">
+                  <div class="architecture-section">
+                    <div class="architecture-title">1. 유저 경험 (FRONT-END)</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">FIGMA 디자인 파이프라인</div>
+                      <div class="architecture-box-desc">네이밍 규칙 준수 및 UI 자동화 구조</div>
+                    </div>
+                    <div class="architecture-arrow">▼</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">UI TOOLKIT (UXML/USS)</div>
+                      <div class="architecture-box-desc">반응형 UI 배치 및 스타일 시트 분리</div>
+                    </div>
+                  </div>
+
+                  <div class="architecture-section">
+                    <div class="architecture-title">2. 게임 로직 (CORE LOGIC)</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">INPUT SYSTEM</div>
+                      <div class="architecture-box-desc">터치 및 드래그 감지 / 이벤트 분기</div>
+                    </div>
+                    <div class="architecture-arrow">▼</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">GAME MANAGER</div>
+                      <div class="architecture-box-desc">점수, 게임 상태(시작/종료) 중앙 제어</div>
+                    </div>
+                    <div class="architecture-arrow">▼</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">PHYSICS &amp; EFFECT</div>
+                      <div class="architecture-box-desc">눈덩이 물리 연산 및 타격감 연출</div>
+                    </div>
+                  </div>
+
+                  <div class="architecture-section">
+                    <div class="architecture-title">3. 데이터 (DATA &amp; BACKEND)</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">SCRIPTABLE OBJECTS</div>
+                      <div class="architecture-box-desc">아이템 밸런스 및 설정 수치 자산화</div>
+                    </div>
+                    <div class="architecture-arrow">▼</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">CLOUD BACKEND</div>
+                      <div class="architecture-box-desc">유저 정보 저장 및 랭킹 시스템 연동</div>
+                    </div>
+                    <div class="architecture-arrow">▼</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">FIREBASE / ADMOB</div>
+                      <div class="architecture-box-desc">광고 수익화 및 로그 기반 데이터 분석</div>
+                    </div>
+                  </div>
+
+                  <div class="architecture-section">
+                    <div class="architecture-title">4. 제작 및 배포 (PIPELINE)</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">UNITY EDITOR WORKFLOW</div>
+                      <div class="architecture-box-desc">프리팹 조립 및 에디터 툴 확장</div>
+                    </div>
+                    <div class="architecture-arrow">▼</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">AUTOMATED BUILD</div>
+                      <div class="architecture-box-desc">Android / iOS 환경별 빌드 최적화</div>
+                    </div>
+                    <div class="architecture-arrow">▼</div>
+                    <div class="architecture-box">
+                      <div class="architecture-box-title">STORE DEPLOYMENT</div>
+                      <div class="architecture-box-desc">Google Play / App Store 출시 및 검증</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <!-- <details class="project-code">
+              <summary data-lang-en="Show code" data-lang-ko="코드 보기">코드 보기</summary>
+              <pre><code>// Example: coroutine-based state control
+IEnumerator Invincible(float duration)
+{
+    playerState.IsInvincible = true;
+    yield return new WaitForSeconds(duration);
+    playerState.IsInvincible = false;
+} -->
+</code></pre>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-story">
+        <div class="row align-items-start">
+          <div class="col-lg-4">
+            <div class="project-media">
+              <iframe
+                src="https://www.youtube.com/embed/DgqO1aJCEA0"
+                title="Shading Project demo"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                style="width: 100%; aspect-ratio: 16 / 9;">
+              </iframe>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="project-header">
+              <h3 data-lang-en="Shading Project (OpenGL)" data-lang-ko="Shading Project (OpenGL)">Shading Project (OpenGL)</h3>
+              <p class="project-actions">
+                <a href="https://www.youtube.com/watch?v=DgqO1aJCEA0&list=PLeLKxXykeYp6kczkvelXnywcuaZSfIBZB&index=4" target="_blank" rel="noopener noreferrer" data-lang-en="Watch demo video" data-lang-ko="데모 영상 보기">데모 영상 보기</a>
+              </p>
+              <p class="project-meta">
+                <span data-lang-en="Duration" data-lang-ko="기간">기간</span>: <span data-lang-en="2024.01 - 2024.04 " data-lang-ko="2024.01 - 2024.04">2024.01 - 2024.04</span>
+                <span class="meta-sep">|</span>
+                <span data-lang-en="Role" data-lang-ko="역할">역할</span>: <span data-lang-en="Graphics Programmer " data-lang-ko="그래픽스 프로그래머 ">그래픽스 프로그래머 </span>
+              </p>
+            </div>
+            <ul class="project-narrative-list">
+              <li><strong data-lang-en="Technical Focus" data-lang-ko="기술 초점">기술 초점</strong>: <span data-lang-en="Deferred shading, G-buffer, dot/cross products, and rendering pipeline fundamentals" data-lang-ko="디퍼드 셰이딩 이해, G-buffer 이해, 내적/외적 이해, 렌더링 파이프라인 이해">디퍼드 셰이딩 이해, G-buffer 이해, 내적/외적 이해, 렌더링 파이프라인 이해</span></li>
+              <li><strong data-lang-en="Graphics Topics" data-lang-ko="그래픽 주제">그래픽 주제</strong>: <span data-lang-en="Reflection vector calculation and cubemap sampling for dynamic environment reflections" data-lang-ko="반사 벡터 계산, 큐브맵 텍스처 샘플링을 통한 환경 반사 동적 표현">반사 벡터 계산, 큐브맵 텍스처 샘플링을 통한 환경 반사 동적 표현</span></li>
+              <li><strong data-lang-en="Output" data-lang-ko="결과물">결과물</strong>: <span data-lang-en="Shading demo and visual comparison samples" data-lang-ko="셰이딩 데모 및 시각 비교 샘플 구성">셰이딩 데모 및 시각 비교 샘플 구성</span></li>
+              <li><strong data-lang-en="Tech Stack" data-lang-ko="기술 스택">기술 스택</strong>: <span data-lang-en="C++, OpenGL, GLSL, ImGui" data-lang-ko="C++, OpenGL, GLSL, ImGui">C++, OpenGL, GLSL, ImGui</span></li>
+            </ul>
+            <details class="project-code">
+              <summary data-lang-en="Graphics Project Architecture" data-lang-ko="그래픽스 프로젝트 아키텍처">그래픽스 프로젝트 아키텍처</summary>
+              <div class="graphics-architecture">
+                <div class="graphics-arch-grid">
+                  <div class="graphics-arch-section">
+                    <div class="graphics-arch-title">1. 데이터 수집 (GEOMETRY PASS)</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">VAO / VBO / EBO</div>
+                      <div class="graphics-arch-box-desc">C++ 정점 데이터의 GPU 메모리 바인딩</div>
+                    </div>
+                    <div class="graphics-arch-arrow">▼</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">G-BUFFER 렌더링</div>
+                      <div class="graphics-arch-box-desc">Position, Normal, Albedo 텍스처 생성</div>
+                    </div>
+                    <div class="graphics-arch-arrow">▼</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">MRT (Multiple Render Targets)</div>
+                      <div class="graphics-arch-box-desc">하나의 드로우콜로 다중 텍스처 동시 출력</div>
+                    </div>
+                  </div>
+
+                  <div class="graphics-arch-section">
+                    <div class="graphics-arch-title">2. 물리 기반 연산 (LIGHTING PASS)</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">DEFERRED SHADING</div>
+                      <div class="graphics-arch-box-desc">G-Buffer 데이터를 샘플링하여 광원 연산</div>
+                    </div>
+                    <div class="graphics-arch-arrow">▼</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">REFLECTION VECTOR MATH</div>
+                      <div class="graphics-arch-box-desc">내적/외적 기반의 반사 벡터(R) 정밀 계산</div>
+                    </div>
+                    <div class="graphics-arch-arrow">▼</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">CUBEMAP SAMPLING</div>
+                      <div class="graphics-arch-box-desc">동적 환경 반사(Environment Mapping) 구현</div>
+                    </div>
+                  </div>
+
+                  <div class="graphics-arch-section">
+                    <div class="graphics-arch-title">3. 엔진 코어 (ENGINE CORE)</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">SHADER LOADER</div>
+                      <div class="graphics-arch-box-desc">GLSL 소스 코드 컴파일 및 런타임 링크</div>
+                    </div>
+                    <div class="graphics-arch-arrow">▼</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">CAMERA &amp; TRANSFORM</div>
+                      <div class="graphics-arch-box-desc">View/Projection 행렬 기반 공간 좌표 변환</div>
+                    </div>
+                    <div class="graphics-arch-arrow">▼</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">TEXTURE MANAGER</div>
+                      <div class="graphics-arch-box-desc">stb_image 기반 이미지 로드 및 밉맵 생성</div>
+                    </div>
+                  </div>
+
+                  <div class="graphics-arch-section">
+                    <div class="graphics-arch-title">4. 개발 도구 (TOOLS &amp; UI)</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">IMGUI INTEGRATION</div>
+                      <div class="graphics-arch-box-desc">실시간 라이트 위치 및 컬러 파라미터 제어</div>
+                    </div>
+                    <div class="graphics-arch-arrow">▼</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">DEBUG VISUALIZER</div>
+                      <div class="graphics-arch-box-desc">G-Buffer 각 채널별 텍스처 실시간 모니터링</div>
+                    </div>
+                    <div class="graphics-arch-arrow">▼</div>
+                    <div class="graphics-arch-box">
+                      <div class="graphics-arch-box-title">FRAME RATE COUNTER</div>
+                      <div class="graphics-arch-box-desc">렌더링 루프 최적화 및 성능 벤치마킹</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="project-archive">
+      <details>
+        <summary data-lang-en="More Projects (Archived)" data-lang-ko="기타 프로젝트 (아카이브)">기타 프로젝트 (아카이브)</summary>
+        <p data-lang-en="Additional prototypes and class projects are grouped here." data-lang-ko="추가 프로토타입/수업 프로젝트 모음">추가 프로토타입/수업 프로젝트 모음</p>
+        <div class="archive-cards">
+          <a class="archive-card" href="projects/bitsaver.html" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/project/bitsaver.png" alt="BIT SAVER">
+            <div>
+              <strong>BIT SAVER (C++ Custom Engine/OpenGL)</strong>
+              <p data-lang-en="Rhythm action game on a custom C++/OpenGL engine (Tech Lead, 4-person team)." data-lang-ko="C++/OpenGL 자체엔진 기반 리듬 액션 게임 (Tech Lead, 4인 팀).">C++/OpenGL 자체엔진 기반 리듬 액션 게임 (Tech Lead, 4인 팀).</p>
+            </div>
+          </a>
+          <a class="archive-card" href="projects/OneSurvival.html" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/project/J Studio Logo.png" alt="One Survival">
+            <div>
+              <strong>One Survival (Unity)</strong>
+              <p data-lang-en="2D Vampire Survival Game in Unity." data-lang-ko="Unity 기반 2D 뱀서라이크 게임">Unity 기반 2D 뱀서라이크 게임</p>
+            </div>
+          </a>
+          <a class="archive-card" href="projects/curve.html" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/project/curves.png" alt="Curve Project">
+            <div>
+              <strong>Curve Project (Unity)</strong>
+              <p data-lang-en="Curve generation and rendering experiment." data-lang-ko="곡선 생성 및 렌더링 실험 프로젝트.">곡선 생성 및 렌더링 실험 프로젝트.</p>
+            </div>
+          </a>
+          <a class="archive-card" href="projects/dating.html" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/project/Dating.jpg" alt="Dating Application">
+            <div>
+              <strong>Dating Application (React Native)</strong>
+              <p data-lang-en="React Native/Firebase app feature implementation." data-lang-ko="React Native/Firebase 앱 기능 구현 경험.">React Native/Firebase 앱 기능 구현 경험.</p>
+            </div>
+          </a>
+          <a class="archive-card" href="projects/paparazzi.html" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/project/paparazzi.png" alt="Paparazzi">
+            <div>
+              <strong>Paparazzi (Unity)</strong>
+              <p data-lang-en="Gameplay/UI implementation in team project." data-lang-ko="팀 프로젝트 내 게임플레이/UI 구현 경험.">팀 프로젝트 내 게임플레이/UI 구현 경험.</p>
+            </div>
+          </a>
+          <a class="archive-card" href="projects/raytracing.html" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/project/raytracing.png" alt="Ray Tracing">
+            <div>
+              <strong>Ray Tracing (OpenGL)</strong>
+              <p data-lang-en="Ray tracing fundamentals and rendering output tests." data-lang-ko="레이 트레이싱 기초 구현 및 출력 테스트.">레이 트레이싱 기초 구현 및 출력 테스트.</p>
+            </div>
+          </a>
+          <a class="archive-card" href="projects/shadingModel.html" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/project/graphic_tech.png" alt="Shading Project">
+            <div>
+              <strong>Shading Project (OpenGL)</strong>
+              <p data-lang-en="Shading model comparison and visual tuning." data-lang-ko="셰이딩 모델 비교 및 시각 튜닝 프로젝트.">셰이딩 모델 비교 및 시각 튜닝 프로젝트.</p>
+            </div>
+          </a>
+          <a class="archive-card" href="projects/treasure_hunter.html" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/project/Treasure_Hunter.jpg" alt="Treasure Hunter">
+            <div>
+              <strong>Treasure Hunter (Unity)</strong>
+              <p data-lang-en="Action gameplay and stage interaction prototype." data-lang-ko="액션 게임플레이 및 스테이지 상호작용 프로토타입.">액션 게임플레이 및 스테이지 상호작용 프로토타입.</p>
+            </div>
+          </a>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- End Project Section -->
+
+<!-- ======= Education Section ======= -->
+  <section id="education" class="services">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-lang-en="Education" data-lang-ko="학력">Education</h2>
+
+      </div>
+      <div class="row">
+        <div class="col-lg-12" data-aos="fade-up" style="display: inline-block;">
+
+
+          <div class="col-md-4 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100" style="padding:0px 0px;padding-bottom: 5px;display: inline-block;">
+              <div class="credential-media">
+                <img src="assets/img/education/dig.jpg" class="img-fluid" alt="">
+              </div>
+
+            <p style="text-align:left;color:#fff;padding: 10px 10px;"><em data-lang-en="BSCS RTIS" data-lang-ko="Bachelor's Degree in Computer Science in RTIS">Bachelor's Degree in Computer Science in RTIS</em></p>
+            <p style="text-align:left;color:#fff;padding: 10px 10px;"><em data-lang-en="BSCS RTIS" data-lang-ko="Redmond, WA, US">Redmond, WA, US</em></p>
+            <p style="text-align:left;color:#fff;padding: 10px 10px;"><em data-lang-en=" Credit: 3.7 / 4.0" data-lang-ko=" 학점: 3.7 / 4.0"> Credit: 3.7 / 4.0</em></p>
+            <h5 style="text-align:left;padding: 0px 10px;" data-lang-en="August 2022 - April 2024" data-lang-ko="2022년 8월 - 2024년 4월">August 2022 - April 2024</h5>
+            <!-- <h6 style="text-align:left;color:#fff;padding: 0px 10px;" data-lang-en="Relevant Coursework" data-lang-ko="관련 과정">Relevant Coursework</h6> -->
+            <!-- <ul style="text-align:left;color:#fff;">
+                <li data-lang-en="Parallel Programming" data-lang-ko="Parallel Programming">Parallel Programming</li>
+                <li data-lang-en="Ray Tracing" data-lang-ko="Ray Tracing">Ray Tracing</li>
+                <li data-lang-en="Real-Time Rendering" data-lang-ko="Real-Time Rendering">Real-Time Rendering</li>
+                <li data-lang-en="Portable Game System" data-lang-ko="Portable Game System">Portable Game System</li>
+                <li data-lang-en="Linear Algebra & 3D Math" data-lang-ko="Linear Algebra & 3D Math">Linear Algebra & 3D Math</li>
+            </ul> -->
+          </div>
+
+          <div class="col-md-4 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100" style="padding:0px 0px;padding-bottom: 5px;display: inline-block;">
+              <div class="credential-media">
+                <img src="assets/img/education/kLogo3.jpg" class="img-fluid" alt="">
+              </div>
+
+            <p style="text-align:left;color:#fff;padding: 5px 10px;"><em data-lang-en="BSCS RTIS" data-lang-ko="디지펜 게임공학과">Bachelor's Degree in Computer Science in RTIS Simulation</em></p>
+            <p style="text-align:left;color:#fff;padding: 5px 10px;"><em data-lang-en=" Credit: 3.7 / 4.0" data-lang-ko=" 학점: 4.0 / 4.5"> Credit: 4.0 / 4.5</em></p>
+            <h5 style="text-align:left;padding: 0px 10px;" data-lang-en="March 2018 - Aug 2024" data-lang-ko="2018년 3월 - 2024년 8월">March 2018 - August 2024</h5>
+            <!-- <h6 style="text-align:left;color:#fff;padding: 0px 10px;" data-lang-en="Relevant Coursework" data-lang-ko="관련 과정">Relevant Coursework</h6> -->
+            <!-- <ul style="text-align:left;color:#fff;">
+                <li data-lang-en="Parallel Programming" data-lang-ko="Parallel Programming">Parallel Programming</li>
+                <li data-lang-en="Ray Tracing" data-lang-ko="Ray Tracing">Ray Tracing</li>
+                <li data-lang-en="Real-Time Rendering" data-lang-ko="Real-Time Rendering">Real-Time Rendering</li>
+                <li data-lang-en="Portable Game System" data-lang-ko="Portable Game System">Portable Game System</li>
+                <li data-lang-en="Linear Algebra & 3D Math" data-lang-ko="Linear Algebra & 3D Math">Linear Algebra & 3D Math</li>
+            </ul> -->
+          </div>
+
+          </div>
+          
+        </div>
+    </div>
+  </section>
+  <!-- End Education Section -->
+
+<!-- ======= Credentials Section ======= -->
+  <section id="credentials" class="services">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-lang-en="Language & Certificates" data-lang-ko="어학 및 자격증">Language & Certificates</h2>
+      </div>
+      <div class="row">
+        <div class="col-lg-12 credentials-row" data-aos="fade-up">
+
+          <div class="col-md-4 mt-4 mt-md-0 icon-box credential-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="credential-media">
+              <img src="assets/img/certification/certificate2_png.png" class="img-fluid" alt="OPic certificate">
+            </div>
+            <p style="text-align:left;color:#fff;padding: 5px 10px;"><em data-lang-en="OPic (English)" data-lang-ko="OPic(영어)">OPic(영어)</em></p>
+            <p style="text-align:left;color:#fff;padding: 5px 10px;"><em data-lang-en="Advanced Low (AL)" data-lang-ko="Advanced Low (AL)">Advanced Low (AL)</em></p>
+            <h5 style="text-align:left;padding: 0px 10px;" data-lang-en="Date: September 23, 2026" data-lang-ko="취득일: 2026년 9월 23일">Date: September 23, 2026</h5>
+          </div>
+
+          <div class="col-md-4 mt-4 mt-md-0 icon-box credential-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="credential-media">
+              <img src="assets/img/certification/certificate_png.png" class="img-fluid" alt="Engineer Information Processing">
+            </div>
+            <p style="text-align:left;color:#fff;padding: 5px 10px;"><em data-lang-en="Engineer Information Processing" data-lang-ko="정보처리기사">정보처리기사</em></p>
+            <h5 style="text-align:left;padding: 0px 10px;" data-lang-en="Date: June 13, 2025" data-lang-ko="취득일: 2025년 6월 13일">Date: June 13, 2025</h5>
+          </div>
+
+          <div class="col-md-4 mt-4 mt-md-0 icon-box credential-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="credential-media">
+              <img src="assets/img/certification/certificate1_png.png" class="img-fluid" alt="ADsP">
+            </div>
+            <p style="text-align:left;color:#fff;padding: 5px 10px;"><em data-lang-en="ADsP (Data Analysis Semi-Professional)" data-lang-ko="데이터분석 준전문가(ADsP)">데이터분석 준전문가(ADsP)</em></p>
+            <h5 style="text-align:left;padding: 0px 10px;" data-lang-en="Date: June 13, 2025" data-lang-ko="취득일: 2025년 6월 13일">Date: June 13, 2025</h5>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- End Credentials Section -->
+
+  <!-- Start Skills Section -->
+
+  <section id="skills" class="services">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-lang-en="Skills" data-lang-ko="기술">Skills</h2>
+      </div>
+
+      <div class="skills-groups" data-aos="fade-up">
+        <article class="skill-group">
+          <h4 data-lang-en="Languages and Databases" data-lang-ko="언어 및 데이터베이스">Languages and Databases</h4>
+          <div class="skill-logo-grid">
+            <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/ISO_C++_Logo.svg" alt="C++"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/c-1.svg" alt="C"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/c--4.svg" alt="C#"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/glsl.png" alt="GLSL"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python"></div>
+          </div>
+        </article>
+
+        <article class="skill-group engines-group">
+          <h4 data-lang-en="Engines" data-lang-ko="엔진">Engines</h4>
+          <div class="skill-logo-grid engines-grid">
+            <div class="skill-logo-item"><img class="skill-logo unity-bright" src="assets/Skill_image/unity-technologies-logo.svg" alt="Unity"></div>
+            <div class="skill-logo-item"><img class="skill-logo unreal-bright" src="assets/Skill_image/unreal-engine-1.svg" alt="Unreal Engine"></div>
+          </div>
+        </article>
+
+        <article class="skill-group">
+          <h4 data-lang-en="Tools and APIs" data-lang-ko="도구 및 API">Tools and APIs</h4>
+          <div class="skill-logo-grid">
+            <div class="skill-logo-item"><img class="skill-logo" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg" alt="Git"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/visual-studio.svg" alt="Visual Studio"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/visual-studio-code-1.svg" alt="Visual Studio Code"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Android_Studio_icon_%282023%29.svg" alt="Android Studio"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="https://upload.wikimedia.org/wikipedia/commons/2/21/OpenGL_logo.svg" alt="OpenGL"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Linux_Logo.jpg" alt="Linux"></div>
+            <div class="skill-logo-item"><img class="skill-logo" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/fastapi/fastapi-original.svg" alt="FastAPI"></div>
+            <div class="skill-logo-item"><img class="skill-logo unity-bright" src="https://cdn.jsdelivr.net/npm/simple-icons@13.0.0/icons/openai.svg" alt="OpenAI API"></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- End Skills Section -->
+
+
+
+
+  <!-- Start Links section -->
+  <section id="links" class="services">
+    <div class="container">
+      <div class="section-title">
+        <h2>Resume & Links</h2>
+      </div>
+      <div class="row">
+        <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
+          <a
+            id="resume-link"
+            href="assets/Resume.pdf"
+            target="_blank"
+            data-current-lang="ko"
+            data-lang-ko-href="assets/Resume.pdf"
+            data-lang-en-href="assets/Resume_Jaewoo_Choi_English.pdf"
+          ><div class="icon"><i class="icofont-page"></i></div></a>
+          <h4 class="title"><a id="resume-title-link" href="assets/Resume.pdf" target="_blank">Resume</a></h4>
+          <p class="description" style="color:#fff;">The link contains downloadable resume</p>
+        </div>
+        <!-- <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up">
+          <a href="https://github.com/rajaprerak/LeetCode_Problems" target="_blank"><div class="icon"><i class="icofont-link"></i></div></a>
+          <h4 class="title"><a href="https://github.com/rajaprerak/LeetCode_Problems" target="_blank">LeetCode Repository</a></h4>
+          <p class="description" style="color:#fff;"> The github repository contains leetcode problems solution in python.</p>
+        </div> -->
+        <!-- <div class="col-md-3 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
+          <a href="https://techingenious.herokuapp.com/" target="_blank"><div class="icon"><i class="icofont-page"></i></div></a>
+          <h4 class="title"><a href="https://techingenious.herokuapp.com/" target="_blank">Blog</a></h4>
+          <p class="description" style="color:#fff;">Blog containing articles on AI, coding, development</p>
+        </div> -->
+      </div>
+    </div>
+  </section> <!--End Links Section -->
+
+<!-- Start Experience Section -->
+
+  <section id="experience" class="services">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-lang-en="Experience & Education" data-lang-ko="경력 및 교육">Experience & Education</h2>
+
+            <!--  </div>
+      <div class="row">
+          <div class="col-lg-12" data-aos="fade-up">
+              <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
+                <h4 style="text-align:left;"><a href="https://www.digipen.edu/" style="color:#12d640">Arizona State University</a><br> </h4>
+                <h5 style="text-align:left;">January 2021 - Present</h5>
+                <p style="text-align:left;color:#fff"><em>Software Engineer </em></p>
+                <ul style="text-align:left;">
+                  <li>Managed large‑scale deployment of JupyterHub with Nbgrader and webwork software, facilitating approx 5500 students.</li>
+                  <li>Configured, troubleshot, and administered server‑side web applications for the statistics department.</li>
+                  <li>Handled Linux server administration and Apache configuration; automated tasks like user account creation, managing student database, and system maintenance using Shell and automation scripts, reducing manual work by 200%.</li>
+                </ul>
+              </div> -->
+              <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
+                <h4 style="text-align:left;"><a href="assets/원티드수상_최우수상.pdf" target="_blank" rel="noopener noreferrer" style="color:#12d640" data-lang-en="Wanted Potenup Game Development Track (Final Project 1st Place)" data-lang-ko="원티드 포텐업 게임 개발 트랙(최종 프로젝트 1등 수상)">Wanted Potenup Game Development Track (Final Project 1st Place)</a><br> </h4>
+                <h5 style="text-align:left;" data-lang-en="January 19, 2026 - July 16, 2026" data-lang-ko="2026년 1월 19일 ~ 7월 16일">January 19, 2026 - July 16, 2026</h5>
+                <p style="text-align:left;color:#fff"><em data-lang-en="CS foundations and production-oriented game development." data-lang-ko="CS 심화 및 실무 중심의 게임 개발 트랙.">CS 심화 및 실무 중심의 게임 개발 트랙.</em></p>
+                <ul style="text-align:left;">
+                    <li data-lang-en="Completed a track focused on advanced CS and production-oriented game development."
+                        data-lang-ko="CS 심화 및 실무 중심의 게임 개발 트랙 이수.">
+                      CS 심화 및 실무 중심의 게임 개발 트랙 이수.
+                    </li>
+                    <li data-lang-en="Studied Unreal Engine fundamentals and completed solo and team projects."
+                        data-lang-ko="Unreal 엔진 기초 학습 및 개인, 팀 프로젝트 진행.">
+                      Unreal 엔진 기초 학습 및 개인, 팀 프로젝트 진행.
+                    </li>
+                    <li data-lang-en="Opened and led an algorithm study three times a week, sharing problem-solving approaches and optimization thinking."
+                        data-lang-ko="주 3회 알고리즘 스터디를 개설 및 운영하며 문제 해결 접근법과 최적화 사고를 공유.">
+                      주 3회 알고리즘 스터디를 개설 및 운영하며 문제 해결 접근법과 최적화 사고를 공유.
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
+                <h4 style="text-align:left;"><a href="https://apps.apple.com/us/app/joopi-a-dating-app/id6743086516" target="_blank" rel="noopener noreferrer" style="color:#12d640" data-lang-en="Software Engineer Intern" data-lang-ko="소프트웨어 엔지니어 인턴">Software Engineer Intern</a><br> </h4>
+                <h5 style="text-align:left;" data-lang-en="2024.01 – 2024.04 (3 mos)" data-lang-ko="2024.01 – 2024.04 (3개월)">2024.01 – 2024.04 (3개월)</h5>
+                <p style="text-align:left;color:#fff"><em data-lang-en="A Round Entertainment (New Jersey) · Remote"
+                  data-lang-ko="A Round Entertainment(New Jersey) · Remote">
+                  A Round Entertainment (New Jersey) · Remote
+                </em></p>
+                <ul style="text-align:left;">
+                    <li data-lang-en="Developed the JOOPI Dating App profile editor and image upload/reordering flow." data-lang-ko="JOOPI 데이팅 앱 프로필 편집 화면 및 이미지 업로드/순서 변경 기능 개발.">
+                      JOOPI 데이팅 앱 프로필 편집 화면 및 이미지 업로드/순서 변경 기능 개발.
+                    </li>
+                    <li data-lang-en="Synced profile data in real time with Firebase and improved UX stability." data-lang-ko="Firebase 기반 실시간 데이터 동기화로 편집 반영 속도 및 UX 안정성 개선.">
+                      Firebase 기반 실시간 데이터 동기화로 편집 반영 속도 및 UX 안정성 개선.
+                    </li>
+                    <li data-lang-en="Collaborated on UI/UX design and delivered bug fixes and feature improvements." data-lang-ko="UI/UX 디자인 협업 및 버그 수정/기능 개선.">
+                      UI/UX 디자인 협업 및 버그 수정/기능 개선.
+                    </li>
+                    <li data-lang-en="Tech Stack: React Native, JavaScript, Expo, Android Studio, CSS, Figma, Firebase."
+                        data-lang-ko="기술 스택: React Native, JavaScript, Expo, Android Studio, CSS, Figma, Firebase.">
+                      기술 스택: React Native, JavaScript, Expo, Android Studio, CSS, Figma, Firebase.
+                    </li>
+                </ul>
+            </div>
+            
+              <!-- <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
+                <h4 style="text-align:left;"><a href="https://www.meditab.com/" target="_blank" style="color:#12d640">Meditab Software Pvt. Ltd.</a><br> </h4>
+                <h5 style="text-align:left;">May 2018 - June 2018</h5>
+                <p style="text-align:left;color:#fff"><em>Programmer Analyst</em></p>
+                <ul style="text-align:left;">
+                  <li>Optimized image processing algorithm of pill detection by creating customized MASKRCNN  algorithm, increasing accuracy by 15%; trained classification algorithm with the help of triplet loss to learn the image embedding of pill, reducing the hassle of collecting data of new pills. </li>
+                  <li>Devised a pipeline of the project to incorporate it into the product of the company. Implemented Restful APIs in Django that enabled our quality Analyst team to increase reporting speed by 46%.</li>
+                  <li>Built a web app to onboard data from the company’s product using Flask, Postgres, and AWS S3, enabling interactive charts in real-time.</li>
+                  <li>Mentored 2 interns to optimize the pill detection algorithm and to include the multiprocessing pipeline, increasing overall speed by 75%.</li>
+                </ul>
+              </div>
+              <div class="col-md-12 mt-4 mt-md-0 icon-box" data-aos="fade-up" data-aos-delay="100">
+                <h4 style="text-align:left;"><a href="https://www.sac.gov.in/Vyom/index.jsp" target="_blank" style="color:#12d640">Space Application Centre, ISRO</a><br> </h4>
+                <h5 style="text-align:left;">Jan 2018 - May 2018</h5>
+                <p style="text-align:left;color:#fff"><em>Research Intern</em></p>
+                <ul style="text-align:left;">
+                  <li>Implemented noise reduction algorithm on the satellite image and prepared architecture for detecting objects in high‑resolution satellite images, achieving 80% accuracy.</li>
+                  <li>Increased accessibility of satellite image data by redesigning database and application for showcasing graphical data.</li>
+                </ul> -->
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- End Experience Section -->
+
+
+
+<!-- ======= Interests Section ======= -->
+  <!-- <section id="interests" class="interests">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-lang-en="Interests" data-lang-ko="관심사">Interests</h2>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-3 col-md-4">
+          <div class="icon-box">
+            <i class="ri-search-line" style="color: #ffbb2c;"></i>
+            <h3>Algorithms</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
+          <div class="icon-box">
+            <i class="ri-ruler-2-line" style="color: #5578ff;"></i>
+            <h3>Computer Graphics</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
+          <div class="icon-box">
+            <i class="ri-gamepad-line" style="color: #e80368;"></i>
+            <h3>Game Programming</h3>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">
+          <div class="icon-box">
+            <i class="ri-numbers-line" style="color: #1c7d32;"></i>
+            <h3>Data Structures</h3>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section> -->
+  <!-- End Interests Section -->
+
+
+  <!-- Start Contact Section -->
+
+  <section id="contacts" class="contact">
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Contact</h2>
+      </div>
+
+      <div class="row mt-2">
+
+        <div class="col-md-6 d-flex align-items-stretch">
+          <div class="info-box">
+            <i class="bx bx-map"></i>
+            <h3 data-lang-en="My Address" data-lang-ko="주소">My Address</h3>
+            <p data-lang-en="Seoul, Gwangjin-gu" data-lang-ko="서울특별시 광진구">서울특별시 광진구</p>
+            
+          </div>
+        </div>
+
+        <div class="col-md-6 mt-4 mt-md-0 d-flex align-items-stretch">
+          <div class="info-box">
+            <i class="bx bx-share-alt"></i>
+            <h3 data-lang-en="Social Profiles" data-lang-ko="소셜 프로필">Social Profiles</h3>
+
+            <div class="social-links">
+              <a href="https://www.github.com/jaw-choi" target="_blank" class="github"><i class="bx bxl-github"></i></a>
+              <a href="https://learn-forever.tistory.com/" target="_blank" class="blog"><i class="bx bxl-blogger"></i></a>
+              <a href="https://jaw-choi.github.io/JWiki/" target="_blank" class="note"><i class="bx bxl-wikipedia"></i></a>
+              <a href="https://www.linkedin.com/in/jaw-choi" target="_blank" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+              <a href="https://play.google.com/store/apps/developer?id=BeoMeo+Studio" target="_blank" class="google-play"><i class="bx bxl-play-store"></i></a>
+              <a href="https://apps.apple.com/kr/developer/hyunduk-seo/id1873688664" target="_blank" class="app-store"><i class="bx bxl-apple"></i></a>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mt-4 d-flex align-items-stretch">
+          <div class="info-box">
+            <i class="bx bx-envelope"></i>
+            <h3 data-lang-en="Email" data-lang-ko="이메일">Email</h3>
+            <p data-lang-en="wod6983@gmail.com" data-lang-ko="wod6983@gmail.com">wod6983@gmail.com</p>
+            
+          </div>
+        </div>
+        <div class="col-md-6 mt-4 d-flex align-items-stretch">
+          <div class="info-box">
+            <i class="bx bx-phone-call"></i>
+            <h3 data-lang-en="Contact" data-lang-ko="연락처">Contact</h3>
+            <p data-lang-en="+1 206-228-3400" data-lang-ko="010-2776-2295">+1 206-228-3400</p>
+            
+          </div>
+        </div>
+      </div>
+      <!-- <div id="sfczmlqxr5caww28rswrt8849ghbekgnh3j" ></div><script type="text/javascript" src="https://counter1.stat.ovh/private/counter.js?c=zmlqxr5caww28rswrt8849ghbekgnh3j&down=async" async></script><noscript><a href="https://www.freecounterstat.com" title="free web counter"><img src="https://counter1.stat.ovh/private/freecounterstat.php?c=zmlqxr5caww28rswrt8849ghbekgnh3j" border="0" title="free web counter" alt="free web counter" style="visibility: none;"></a></noscript> -->
+    </div>
+  </section>
+
+  <!-- End Contact Section -->
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
+  <script src="assets/vendor/counterup/counterup.min.js"></script>
+  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/venobox/venobox.min.js"></script>
+  <script src="assets/vendor/typed.js/typed.min.js"></script>
+  <script type="text/javascript">
+    var typed = new Typed('.typing',{
+      strings: ["Game Developer", "Software Engineer", "Graphics Programmer"],
+      loop: true,
+      typeSpeed: 65,
+      backSpeed: 65
+    });
+  </script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    // 스킬 아이콘에 마우스를 올리면 포인터 옆에 이름(alt)을 표시
+    (function () {
+      var tip = document.createElement('div');
+      tip.className = 'skill-tooltip';
+      document.body.appendChild(tip);
+      document.querySelectorAll('#skills .skill-logo-item').forEach(function (item) {
+        var img = item.querySelector('img');
+        var name = img && img.getAttribute('alt');
+        if (!name) return;
+        item.addEventListener('mouseenter', function () {
+          tip.textContent = name;
+          tip.style.opacity = 1;
+        });
+        item.addEventListener('mousemove', function (e) {
+          var x = e.clientX + 14, y = e.clientY + 18;
+          var w = tip.offsetWidth;
+          if (x + w > window.innerWidth - 8) x = e.clientX - w - 14;
+          tip.style.left = x + 'px';
+          tip.style.top = y + 'px';
+        });
+        item.addEventListener('mouseleave', function () {
+          tip.style.opacity = 0;
+        });
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
+
