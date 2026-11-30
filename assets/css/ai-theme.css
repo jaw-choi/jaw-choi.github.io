@@ -1,0 +1,214 @@
+/* ai.html 전용 색상 테마: 딥 틸 배경 + 시안 포인트.
+   style.css의 색 선언 중 해당하는 것만 같은 선택자로 덮어씁니다. style.css 자체는 수정하지 않습니다. */
+
+body::before {
+  background: #011a1a;
+}
+
+a {
+  color: #22d3ee;
+}
+
+a:hover {
+  color: #22d3ee;
+}
+
+#header h2 {
+  color: #22d3ee;
+}
+
+#header h2 span {
+  border-bottom: 2px solid #0e7490;
+}
+
+#header .social-links a:hover {
+  background: #0e7490;
+}
+
+.nav-menu a:hover,
+.nav-menu .active > a,
+.nav-menu li:hover > a {
+  color: #22d3ee;
+}
+
+.nav-menu .dropdown {
+  background-color: #22d3ee;
+}
+
+.nav-menu .dropdown li a:hover {
+  background-color: #22d3ee;
+}
+
+.mobile-nav a:hover,
+.mobile-nav .active > a,
+.mobile-nav li:hover > a {
+  color: #0e7490;
+}
+
+#header.header-top {
+  background: #08333a;
+}
+
+.about-me .content h3 {
+  color: #0e7490;
+}
+
+.about-me .content ul i {
+  color: #0e7490;
+}
+
+.about-me .about-socials-eyebrow {
+  color: #22d3ee;
+}
+
+.about-me .about-social-card {
+  border: 1px solid rgba(34, 211, 238, 0.18);
+}
+
+.about-me .about-social-card:hover {
+  border-color: rgba(34, 211, 238, 0.42);
+  background: rgba(34, 211, 238, 0.08);
+}
+
+.about-me .about-social-card i {
+  background: rgba(34, 211, 238, 0.12);
+  color: #22d3ee;
+}
+
+.counts .count-box i {
+  color: #0e7490;
+}
+
+.skills .progress-bar {
+  background-color: #0e7490;
+}
+
+.interests .icon-box {
+  background: #08333a;
+}
+
+.interests .icon-box:hover {
+  background: #0a4047eb;
+}
+
+.testimonials .owl-dot.active {
+  background-color: #0e7490 !important;
+}
+
+.resume .resume-item h4 {
+  color: #0e7490;
+}
+
+.services .icon-box {
+  background: #08333a;
+}
+
+.services .icon-box .icon {
+  background: #0e7490;
+}
+
+.services .icon-box:hover {
+  background: #0a4a52;
+  border-color: #0e7490;
+}
+
+.services .icon-box:hover .icon i {
+  color: #0e7490;
+}
+
+.services .icon-box:hover .icon::before {
+  background: #67e8f9;
+}
+
+.services .icon-box:hover h4 a,
+.services .icon-box:hover p {
+  color: #22d3ee;
+}
+
+#skills .skill-group {
+  background: rgba(8, 51, 58, 0.75);
+}
+
+.project-narrative .story-card {
+  background: rgba(8, 51, 58, 0.9);
+}
+
+.project-story {
+  background: rgba(8, 51, 58, 0.7);
+}
+
+.project-actions a {
+  color: #22d3ee;
+}
+
+.project-actions a:hover {
+  color: #67e8f9;
+}
+
+.keyword-group {
+  background: rgba(8, 51, 58, 0.8);
+}
+
+.keyword-pill {
+  color: #22d3ee;
+  border: 1px solid rgba(34, 211, 238, 0.4);
+  background: rgba(34, 211, 238, 0.12);
+}
+
+.impact-table {
+  background: rgba(8, 51, 58, 0.75);
+}
+
+.architecture-diagram {
+  --card-bg: rgba(8, 51, 58, 0.9);
+  --accent-color: #22d3ee;
+}
+
+.project-archive details {
+  background: rgba(8, 51, 58, 0.55);
+}
+
+.project-archive summary {
+  color: #22d3ee;
+}
+
+.project-archive .archive-card:hover {
+  border-color: rgba(34, 211, 238, 0.6);
+  background: rgba(34, 211, 238, 0.08);
+}
+
+.portfolio #portfolio-flters li:hover,
+.portfolio #portfolio-flters li.filter-active {
+  background: #0e7490;
+}
+
+.contact .info-box {
+  background: #08333a;
+}
+
+.contact .info-box .social-links a:hover {
+  color: #22d3ee;
+}
+
+.contact .php-email-form .sent-message {
+  background: #0e7490;
+}
+
+.contact .php-email-form .loading:before {
+  border: 3px solid #0e7490;
+}
+
+.contact .php-email-form button[type='submit'] {
+  background: #0e7490;
+}
+
+.credits a {
+  color: #0e7490;
+}
+
+
+/* HTML 안에 직접 적힌 초록(inline style)은 !important로 덮어씀 */
+[style*="12d640" i] {
+  color: #22d3ee !important;
+  border-color: #22d3ee !important;
+}

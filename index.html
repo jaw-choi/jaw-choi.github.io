@@ -30,6 +30,7 @@
 
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/skill-tooltip.css" rel="stylesheet">
 
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -974,10 +975,6 @@ IEnumerator Invincible(float duration)
             <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/c-1.svg" alt="C"></div>
             <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/c--4.svg" alt="C#"></div>
             <div class="skill-logo-item"><img class="skill-logo" src="assets/Skill_image/glsl.png" alt="GLSL"></div>
-            <div class="skill-logo-item"><img class="skill-logo" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" alt="JavaScript"></div>
-            <div class="skill-logo-item"><img class="skill-logo" src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML5"></div>
-            <div class="skill-logo-item"><img class="skill-logo" src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg" alt="CSS3"></div>
-            <div class="skill-logo-item"><img class="skill-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/37/Firebase_Logo.svg" alt="Firebase"></div>
             <div class="skill-logo-item"><img class="skill-logo" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="Python"></div>
           </div>
         </article>
@@ -1258,6 +1255,34 @@ IEnumerator Invincible(float duration)
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
+
+  <script>
+    // 스킬 아이콘에 마우스를 올리면 포인터 옆에 이름(alt)을 표시
+    (function () {
+      var tip = document.createElement('div');
+      tip.className = 'skill-tooltip';
+      document.body.appendChild(tip);
+      document.querySelectorAll('#skills .skill-logo-item').forEach(function (item) {
+        var img = item.querySelector('img');
+        var name = img && img.getAttribute('alt');
+        if (!name) return;
+        item.addEventListener('mouseenter', function () {
+          tip.textContent = name;
+          tip.style.opacity = 1;
+        });
+        item.addEventListener('mousemove', function (e) {
+          var x = e.clientX + 14, y = e.clientY + 18;
+          var w = tip.offsetWidth;
+          if (x + w > window.innerWidth - 8) x = e.clientX - w - 14;
+          tip.style.left = x + 'px';
+          tip.style.top = y + 'px';
+        });
+        item.addEventListener('mouseleave', function () {
+          tip.style.opacity = 0;
+        });
+      });
+    })();
+  </script>
 
 </body>
 

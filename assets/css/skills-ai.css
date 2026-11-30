@@ -14,7 +14,7 @@
 
 #skills .skill-chip {
   padding: 5px 12px;
-  border: 1px solid #12d640;
+  border: 1px solid #22d3ee;
   border-radius: 16px;
   color: #fff;
   font-size: 14px;
@@ -24,7 +24,7 @@
 /* 학습 중인 기술은 점선으로 구분 */
 #skills .skill-chip.learning {
   border-style: dashed;
-  border-color: rgba(18, 214, 64, 0.55);
+  border-color: rgba(34, 211, 238, 0.55);
   color: rgba(255, 255, 255, 0.8);
 }
 
@@ -48,7 +48,7 @@
   padding: 6px 10px;
   border-radius: 6px;
   background: rgba(0, 0, 0, 0.88);
-  border: 1px solid #12d640;
+  border: 1px solid #22d3ee;
   color: #fff;
   font-size: 13px;
   line-height: 1.2;
