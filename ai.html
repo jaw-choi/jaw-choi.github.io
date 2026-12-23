@@ -253,6 +253,64 @@ LLM, RAG, 에이전트를 활용한 AI 서비스를 만드는 개발자입니다
         <div class="row align-items-start">
           <div class="col-lg-4">
             <div class="project-media">
+              <div style="padding:28px 16px;border:1px solid #12d640;border-radius:8px;text-align:center;color:#fff;line-height:1.9;">
+                Game (C++)<br>&darr;<br>API Gateway &rarr; Lambda<br>&darr;<br>Firehose &rarr; S3 &rarr; Athena<br>&darr;<br>AI Agents (Bedrock)<br>&darr;<br>Discord &middot; Grafana
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-8">
+            <div class="project-header">
+              <h3 data-lang-en="Depengs Play Data Analysis and AI Agents (AWS / Python / LLM)" data-lang-ko="Depengs 플레이 데이터 분석과 AI 에이전트 (AWS, Python, LLM)">Depengs 플레이 데이터 분석과 AI 에이전트 (AWS, Python, LLM)</h3>
+              <p class="project-actions">
+                <a href="https://github.com/jaw-choi/depengs-analytics" target="_blank" rel="noopener noreferrer" data-lang-en="View on GitHub" data-lang-ko="GitHub 보기">GitHub 보기</a>
+              </p>
+              <p class="project-meta">
+                <span data-lang-en="Duration" data-lang-ko="기간">기간</span>: <span data-lang-en="2026.12" data-lang-ko="2026.12">2026.12</span>
+                <span class="meta-sep">|</span>
+                <span data-lang-en="Role" data-lang-ko="역할">역할</span>: <span data-lang-en="Data pipeline, customer/dev agents, monitoring / 2-person team (teammate built the marketing agent)" data-lang-ko="데이터 파이프라인·고객/개발 에이전트·모니터링 담당 / 2인 팀 (마케팅 에이전트는 팀원 담당)">데이터 파이프라인·고객/개발 에이전트·모니터링 담당 / 2인 팀 (마케팅 에이전트는 팀원 담당)</span>
+              </p>
+            </div>
+            <ul class="project-narrative-list">
+              <li><strong data-lang-en="Why" data-lang-ko="프로젝트 배경">프로젝트 배경</strong>: <span data-lang-en="Our team&#x27;s indie game Depengs could only hold small playtests, and testers rarely filled in surveys, so we could not tell where and why players quit. I built a cycle that records every run automatically, analyzes what players said (surveys) together with what they did (play data), and turns it into the next update&#x27;s priorities." data-lang-ko="팀에서 만든 인디 게임 Depengs는 플레이 테스트를 크게 열 수 없고 설문 응답도 적어서, 유저가 어디서 왜 그만뒀는지 알 수 없었음. 그래서 모든 판을 자동으로 기록하고, 유저가 말한 것(설문)과 실제로 한 것(플레이)을 함께 분석해 다음 업데이트 우선순위로 바꾸는 사이클을 만들고자 함">팀에서 만든 인디 게임 Depengs는 플레이 테스트를 크게 열 수 없고 설문 응답도 적어서, 유저가 어디서 왜 그만뒀는지 알 수 없었음. 그래서 모든 판을 자동으로 기록하고, 유저가 말한 것(설문)과 실제로 한 것(플레이)을 함께 분석해 다음 업데이트 우선순위로 바꾸는 사이클을 만들고자 함</span></li>
+              <li><strong data-lang-en="Technical Focus" data-lang-ko="기술 초점">기술 초점</strong>: <span data-lang-en="Serverless event collection on AWS, code-first analysis with LLM-written summaries, and safe operation without keys or open ports" data-lang-ko="AWS 서버리스 이벤트 수집, 계산은 코드·문장은 LLM으로 나눈 분석 에이전트, 키와 열린 포트 없는 운영">AWS 서버리스 이벤트 수집, 계산은 코드·문장은 LLM으로 나눈 분석 에이전트, 키와 열린 포트 없는 운영</span></li>
+              <li>
+                <strong data-lang-en="Key Contributions" data-lang-ko="주요 기여">주요 기여</strong>
+                <ul style="list-style: disc; padding-left: 18px; margin-top: 6px;">
+                  <li><span data-lang-en="Added about 20 event types (run start, merge, wave, run end, crash, performance) to the C++ game client, and built a serverless path: API Gateway and Lambda validate an allow-list, DynamoDB conditional writes drop resent duplicates, and Firehose writes to date-partitioned S3 for Athena SQL" data-lang-ko="C++ 게임 클라이언트에 판 시작·합성·웨이브·종료·크래시·성능 등 20여 종 이벤트 전송을 넣고, API Gateway·Lambda 허용 목록 검증 → DynamoDB 조건부 쓰기로 재전송 중복 제거 → Firehose → 날짜 파티션 S3 → Athena SQL로 이어지는 서버리스 수집 경로 구성">C++ 게임 클라이언트에 판 시작·합성·웨이브·종료·크래시·성능 등 20여 종 이벤트 전송을 넣고, API Gateway·Lambda 허용 목록 검증 → DynamoDB 조건부 쓰기로 재전송 중복 제거 → Firehose → 날짜 파티션 S3 → Athena SQL로 이어지는 서버리스 수집 경로 구성</span></li>
+                  <li><span data-lang-en="Built a customer analysis agent (Step Functions, hourly) and a dev agent (EventBridge, daily 09:05) that combine play records with Google Form surveys, publishing a JSON contract for the teammate&#x27;s marketing agent and update priorities to Discord" data-lang-ko="플레이 기록과 구글 폼 설문을 종합하는 고객 분석 에이전트(Step Functions, 매시간)와 개발 에이전트(EventBridge, 매일 09:05)를 만들어, 팀원의 마케팅 에이전트에는 JSON 계약으로 요약을, 개발팀에는 디스코드로 다음 업데이트 우선순위를 자동 전달">플레이 기록과 구글 폼 설문을 종합하는 고객 분석 에이전트(Step Functions, 매시간)와 개발 에이전트(EventBridge, 매일 09:05)를 만들어, 팀원의 마케팅 에이전트에는 JSON 계약으로 요약을, 개발팀에는 디스코드로 다음 업데이트 우선순위를 자동 전달</span></li>
+                  <li><span data-lang-en="Ran 227 automated runs with AI bots built from 18 personas and 5 languages to cover the shortage of human testers, found 10 bugs, kept bot control failures apart from real bugs, and excluded AI results from marketing evidence" data-lang-ko="사람 테스터 부족을 보완하려고 18가지 페르소나·5개 언어의 AI 봇으로 227판을 자동 플레이해 버그 10건을 발견. 봇 자신의 조작 실패는 버그와 분리하고, AI 결과는 마케팅 근거에서 제외">사람 테스터 부족을 보완하려고 18가지 페르소나·5개 언어의 AI 봇으로 227판을 자동 플레이해 버그 10건을 발견. 봇 자신의 조작 실패는 버그와 분리하고, AI 결과는 마케팅 근거에서 제외</span></li>
+                  <li><span data-lang-en="Visualized FPS, CPU, and memory measured on players&#x27; PCs with an exporter, Prometheus, and Grafana on one EC2 (t3.small) with zero open ports, SSM port forwarding only, and passwords in Parameter Store; added a read-only Athena MCP server (SQL guard, read-only IAM, 1 GB scan cap) so AI can query play data safely" data-lang-ko="플레이어 PC에서 측정한 FPS·CPU·메모리를 EC2(t3.small) 한 대의 Exporter·Prometheus·Grafana로 시각화(열린 포트 0개, SSM 포트 포워딩 접속, 비밀번호는 Parameter Store). AI가 플레이 데이터를 직접 질의하도록 읽기 전용 Athena MCP 서버(SQL 검사, 읽기 전용 IAM, 스캔 상한 1GB)도 구현">플레이어 PC에서 측정한 FPS·CPU·메모리를 EC2(t3.small) 한 대의 Exporter·Prometheus·Grafana로 시각화(열린 포트 0개, SSM 포트 포워딩 접속, 비밀번호는 Parameter Store). AI가 플레이 데이터를 직접 질의하도록 읽기 전용 Athena MCP 서버(SQL 검사, 읽기 전용 IAM, 스캔 상한 1GB)도 구현</span></li>
+                </ul>
+              </li>
+              <li><strong data-lang-en="Results" data-lang-ko="성과">성과</strong>: <span data-lang-en="Collected 296 real runs from 13 PCs (12/8–12/11) with 0 crashes and 144 FPS on average. 77% of runs quit within a minute were restarted within five minutes (per-player average 59 minutes), and 41% of defeats happened at stage 2, so the early difficulty wall became the top update priority" data-lang-ko="실제 유저 296판·13 PC 수집(12/8~12/11), 크래시 0건·평균 FPS 144. 1분 안에 끝난 판의 77%가 5분 안에 재시작(1인 총 플레이 평균 59분), 패배의 41%가 2스테이지에 몰려 초반 난이도 벽을 다음 업데이트 1순위로 제시">실제 유저 296판·13 PC 수집(12/8~12/11), 크래시 0건·평균 FPS 144. 1분 안에 끝난 판의 77%가 5분 안에 재시작(1인 총 플레이 평균 59분), 패배의 41%가 2스테이지에 몰려 초반 난이도 벽을 다음 업데이트 1순위로 제시</span></li>
+              <li><strong data-lang-en="Tech Stack" data-lang-ko="기술 스택">기술 스택</strong>: <span>AWS (API Gateway, Lambda, DynamoDB, Firehose, S3, Glue, Athena, Step Functions, EventBridge, Bedrock, EC2, SSM, IAM), Python, Docker, Prometheus, Grafana, MCP, C++</span></li>
+            </ul>
+            <details class="project-code">
+              <summary data-lang-en="Troubleshooting &amp; Lessons" data-lang-ko="문제 해결 / 배운 점">문제 해결 / 배운 점</summary>
+              <div class="project-note">
+                <p><strong data-lang-en="Issues &amp; Solutions" data-lang-ko="문제 해결">문제 해결</strong></p>
+                <ul class="project-narrative-list">
+                  <li><strong data-lang-en="Survey summary reversed by the LLM" data-lang-ko="Bedrock 설문 요약이 정반대">Bedrock 설문 요약이 정반대</strong>: <span data-lang-en="Bedrock Nova Lite summarized a replay-intent average of 4/5 as &quot;does not want to replay&quot; and invented numbers. Scale direction, averages, z-tests, and priorities moved into tested Python code; the LLM only writes sentences from given numbers, and any summary with a number not in the facts is discarded." data-lang-ko="Bedrock Nova Lite가 재플레이 의향 평균 4/5를 &quot;하기 싫다&quot;로 요약하고 숫자를 지어냄. 척도 방향·평균·z 검정·우선순위는 테스트로 고정한 Python 코드가 맡고, LLM은 받은 숫자로 문장만 쓰게 바꿈. 사실에 없는 숫자가 들어간 요약은 폐기">Bedrock Nova Lite가 재플레이 의향 평균 4/5를 "하기 싫다"로 요약하고 숫자를 지어냄. 척도 방향·평균·z 검정·우선순위는 테스트로 고정한 Python 코드가 맡고, LLM은 받은 숫자로 문장만 쓰게 바꿈. 사실에 없는 숫자가 들어간 요약은 폐기</span></li>
+                  <li><strong data-lang-en="Hourly analysis failed three times" data-lang-ko="매시간 분석 3회 연속 실패">매시간 분석 3회 연속 실패</strong>: <span data-lang-en="Someone edited the Google Form, and the form fingerprint check stopped the analysis on purpose. I retired the removed questions and updated the fingerprint so old answers are still read." data-lang-ko="누군가 구글 폼 문항을 수정해 폼 지문 검사 안전장치가 의도대로 분석을 멈춤. 없어진 문항은 은퇴 처리하고 새 지문으로 갱신해 예전 응답도 그대로 읽도록 복구">누군가 구글 폼 문항을 수정해 폼 지문 검사 안전장치가 의도대로 분석을 멈춤. 없어진 문항은 은퇴 처리하고 새 지문으로 갱신해 예전 응답도 그대로 읽도록 복구</span></li>
+                  <li><strong data-lang-en="&quot;Merge odds feel wrong&quot; feedback" data-lang-ko="&quot;합성 확률이 이상하다&quot; 설문 불만">"합성 확률이 이상하다" 설문 불만</strong>: <span data-lang-en="Merges succeeded 341 of 617 times (360 expected), z = -1.87, inside the |z| &lt; 2 threshold. Instead of calling it a bug, the agent suggested showing odds and improving the failure feedback while monitoring." data-lang-ko="합성 성공 341/617(기대 360), z = −1.87로 기준 |z| &lt; 2 안쪽. 버그로 단정하지 않고 확률 표시와 실패 연출 개선을 제안하고 계속 관찰">합성 성공 341/617(기대 360), z = −1.87로 기준 |z| &lt; 2 안쪽. 버그로 단정하지 않고 확률 표시와 실패 연출 개선을 제안하고 계속 관찰</span></li>
+                </ul>
+                <p><strong data-lang-en="Lessons Learned" data-lang-ko="배운 점">배운 점</strong></p>
+                <ul class="project-narrative-list">
+                  <li data-lang-en="Give the LLM sentences, not judgments. Only when calculation and decisions were fixed in code and tests could I trust the agent&#x27;s output." data-lang-ko="LLM에는 판단이 아니라 문장만 맡겨야 한다는 것을 배움. 계산과 판정을 코드와 테스트로 고정하고 나서야 에이전트 결과를 믿을 수 있었음">LLM에는 판단이 아니라 문장만 맡겨야 한다는 것을 배움. 계산과 판정을 코드와 테스트로 고정하고 나서야 에이전트 결과를 믿을 수 있었음</li>
+                  <li data-lang-en="Stopping beats being quietly wrong. Because the safeguards halted on bad input, wrong analysis never reached the marketing agent." data-lang-ko="조용히 틀린 결과를 내보내는 것보다 멈추는 게 낫다는 것을 직접 겪음. 이상을 감지하면 멈추도록 만든 덕분에 틀린 분석이 마케팅으로 넘어가지 않음">조용히 틀린 결과를 내보내는 것보다 멈추는 게 낫다는 것을 직접 겪음. 이상을 감지하면 멈추도록 만든 덕분에 틀린 분석이 마케팅으로 넘어가지 않음</li>
+                  <li data-lang-en="How a metric is defined changes the conclusion. A 41-second median run looked like churn, but per-player time including restarts (average 59 minutes) showed players kept rerolling for a good start." data-lang-ko="지표를 어떻게 정의하느냐가 결론을 바꾼다는 것을 배움. 한 판 중앙값 41초만 보면 이탈 같았지만, 재시작을 합친 1인 총 플레이 시간(평균 59분)으로 다시 보니 좋은 시작이 나올 때까지 리롤하며 계속 플레이하고 있었음">지표를 어떻게 정의하느냐가 결론을 바꾼다는 것을 배움. 한 판 중앙값 41초만 보면 이탈 같았지만, 재시작을 합친 1인 총 플레이 시간(평균 59분)으로 다시 보니 좋은 시작이 나올 때까지 리롤하며 계속 플레이하고 있었음</li>
+                  <li data-lang-en="Choose infrastructure for the current scale and keep secrets out of code: serverless collection that costs almost nothing when idle, one EC2 for monitoring, no keys in the client, least-privilege IAM per agent." data-lang-ko="규모에 맞는 인프라와 키 없는 운영의 중요성을 익힘. 요청이 없으면 비용이 거의 없는 서버리스 수집, 모니터링은 EC2 한 대, 클라이언트에 키를 넣지 않고 에이전트마다 자기 폴더만 쓰는 최소 권한 IAM 적용">규모에 맞는 인프라와 키 없는 운영의 중요성을 익힘. 요청이 없으면 비용이 거의 없는 서버리스 수집, 모니터링은 EC2 한 대, 클라이언트에 키를 넣지 않고 에이전트마다 자기 폴더만 쓰는 최소 권한 IAM 적용</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-story">
+        <div class="row align-items-start">
+          <div class="col-lg-4">
+            <div class="project-media">
               <img src="assets/img/project/jarvis.svg" alt="JARVIS AI assistant architecture">
             </div>
           </div>
@@ -300,55 +358,6 @@ LLM, RAG, 에이전트를 활용한 AI 서비스를 만드는 개발자입니다
                   <li data-lang-en="&quot;It works&quot; needs numbers. Accuracy dropped from 98% on 40 easy sentences to 77% on realistic speech, and the evaluation set exposed a dangerous failure where &quot;delete all todos&quot; ran and replied &quot;done&quot;." data-lang-ko="&quot;잘 된다&quot;는 수치로 말해야 한다는 것을 배움. 쉬운 문장 40개에서 98%였던 정확도가 현실적인 발화에서는 77%로 떨어졌고, &quot;할 일 전부 삭제해줘&quot;를 그대로 실행하고 &quot;완료했어요&quot;라고 답하는 위험한 실패도 평가 세트 덕분에 발견함">&quot;잘 된다&quot;는 수치로 말해야 한다는 것을 배움. 쉬운 문장 40개에서 98%였던 정확도가 현실적인 발화에서는 77%로 떨어졌고, &quot;할 일 전부 삭제해줘&quot;를 그대로 실행하고 &quot;완료했어요&quot;라고 답하는 위험한 실패도 평가 세트 덕분에 발견함</li>
                   <li data-lang-en="Safety does not have to mean asking the user every time. Confirmation prompts slowed every command, so I moved safety into how actions run (graceful close, allow-lists) and what happens after (notices, undo)." data-lang-ko="안전장치가 꼭 매번 묻는 방식일 필요는 없다는 것을 배움. 모든 실행을 확인받자 대화가 느려져서, 안전은 실행 방식(정상 종료, 허용 목록)과 사후 수단(알림, 되돌리기)으로 옮기고 확인 질문은 최소화함">안전장치가 꼭 매번 묻는 방식일 필요는 없다는 것을 배움. 모든 실행을 확인받자 대화가 느려져서, 안전은 실행 방식(정상 종료, 허용 목록)과 사후 수단(알림, 되돌리기)으로 옮기고 확인 질문은 최소화함</li>
                   <li data-lang-en="In a five-person team developing in parallel, I connected modules through adapters and agreed message contracts without editing teammates' code, and marked unregistered tools as [simulation] instead of faking success." data-lang-ko="5명이 동시에 개발하는 환경에서 다른 팀원 코드를 고치지 않고 어댑터와 명세 기반 메시지로 연결하는 협업 방식을 익힘. 아직 연결되지 않은 기능은 가짜 성공 대신 [시뮬레이션]으로 표시해 결과를 정직하게 보고함">5명이 동시에 개발하는 환경에서 다른 팀원 코드를 고치지 않고 어댑터와 명세 기반 메시지로 연결하는 협업 방식을 익힘. 아직 연결되지 않은 기능은 가짜 성공 대신 [시뮬레이션]으로 표시해 결과를 정직하게 보고함</li>
-                </ul>
-              </div>
-            </details>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-story">
-        <div class="row align-items-start">
-          <div class="col-lg-4">
-            <div class="project-media">
-              <div style="padding:28px 16px;border:1px solid #12d640;border-radius:8px;text-align:center;color:#fff;line-height:1.9;">
-                Juice Shop<br>&darr;<br>nginx &rarr; Wazuh<br>&darr;<br>Python rules<br>&darr;<br>LangGraph report
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-8">
-            <div class="project-header">
-              <h3 data-lang-en="Wazuh Alert Analysis with LangGraph (Docker / Python / LLM)" data-lang-ko="Wazuh 보안 경보 분석과 LangGraph 조사 보고서 (Docker, Python, LLM)">Wazuh 보안 경보 분석과 LangGraph 조사 보고서 (Docker, Python, LLM)</h3>
-              <p class="project-actions">
-                <a href="assets/Wazuh_LangGraph_프로젝트_개요_가독성개선.pdf" target="_blank" rel="noopener noreferrer" data-lang-en="View project note" data-lang-ko="프로젝트 노트 보기">프로젝트 노트 보기</a>
-              </p>
-              <p class="project-meta">
-                <span data-lang-en="Duration" data-lang-ko="기간">기간</span>: <span data-lang-en="2026.11 (about 7 hours)" data-lang-ko="2026.11 (약 7시간)">2026.11 (약 7시간)</span>
-                <span class="meta-sep">|</span>
-                <span data-lang-en="Role" data-lang-ko="역할">역할</span>: <span data-lang-en="Solo project: design and verification criteria, implemented with AI coding agents" data-lang-ko="개인 프로젝트, 설계와 검증 기준 수립, AI 코드 에이전트와 협업 구현">개인 프로젝트, 설계와 검증 기준 수립, AI 코드 에이전트와 협업 구현</span>
-              </p>
-            </div>
-            <ul class="project-narrative-list">
-              <li><strong data-lang-en="Why" data-lang-ko="프로젝트 배경">프로젝트 배경</strong>: <span data-lang-en="Handing security alerts entirely to an LLM makes interpretation unstable and hard to verify. I built an alert analysis flow where code handles classification and counting, and the LLM only writes explanations and recommended checks." data-lang-ko="보안 경보를 LLM에게 통째로 맡기면 해석이 흔들리고 근거를 확인하기 어렵습니다. 그래서 분류와 집계는 코드가 맡고, LLM은 설명과 권장 확인 사항만 쓰도록 역할을 나눈 경보 분석 흐름을 만들었습니다.">보안 경보를 LLM에게 통째로 맡기면 해석이 흔들리고 근거를 확인하기 어렵습니다. 그래서 분류와 집계는 코드가 맡고, LLM은 설명과 권장 확인 사항만 쓰도록 역할을 나눈 경보 분석 흐름을 만들었습니다.</span></li>
-              <li><strong data-lang-en="Technical Focus" data-lang-ko="기술 초점">기술 초점</strong>: <span data-lang-en="Separating rule-based classification from LLM explanation, and tracing missing log collection" data-lang-ko="규칙 기반 분류와 LLM 설명의 역할 분리, 로그 수집 누락 원인 추적">규칙 기반 분류와 LLM 설명의 역할 분리, 로그 수집 누락 원인 추적</span></li>
-              <li>
-                <strong data-lang-en="Key Contributions" data-lang-ko="주요 기여">주요 기여</strong>
-                <ul style="list-style: disc; padding-left: 18px; margin-top: 6px;">
-                  <li><span data-lang-en="Built a pipeline from Juice Shop attack requests through nginx logs, Wazuh detection, Indexer storage, Python collection, OWASP Top 10:2021 classification, to a Korean LangGraph report" data-lang-ko="OWASP Juice Shop의 공격 요청이 nginx 로그, Wazuh 탐지, Indexer 저장, Python 수집, OWASP Top 10:2021 분류, LangGraph 한국어 보고서까지 이어지는 파이프라인 구성">OWASP Juice Shop의 공격 요청이 nginx 로그, Wazuh 탐지, Indexer 저장, Python 수집, OWASP Top 10:2021 분류, LangGraph 한국어 보고서까지 이어지는 파이프라인 구성</span></li>
-                  <li><span data-lang-en="Code keeps HTTP status and classification results while the LLM only writes explanations; LLM calls are skipped when there is nothing to classify" data-lang-ko="HTTP 상태코드와 분류 결과는 코드가 보존하고 LLM은 설명만 작성하게 분리했으며, 분류할 경보가 없으면 LLM 호출을 생략">HTTP 상태코드와 분류 결과는 코드가 보존하고 LLM은 설명만 작성하게 분리했으며, 분류할 경보가 없으면 LLM 호출을 생략</span></li>
-                  <li><span data-lang-en="Found that login POST bodies were missing from default access logs, then added an nginx body log, a JSON decoder, and custom rule 100020" data-lang-ko="로그인 POST 본문이 기본 접근로그에 남지 않는 문제를 찾아 nginx 본문 로그와 JSON 디코더, 커스텀 룰 100020을 추가">로그인 POST 본문이 기본 접근로그에 남지 않는 문제를 찾아 nginx 본문 로그와 JSON 디코더, 커스텀 룰 100020을 추가</span></li>
-                  <li><span data-lang-en="Confirmed that Wazuh rule 31106 is not XSS specific but a web attack with HTTP 200 rule, and separated SQL injection, XSS, and path traversal by URL and body patterns" data-lang-ko="Wazuh 룰 31106이 XSS 전용이 아니라 HTTP 200 웹 공격 응답 룰임을 확인하고 URL과 본문 패턴으로 SQL 인젝션, XSS, 경로조작을 구분">Wazuh 룰 31106이 XSS 전용이 아니라 HTTP 200 웹 공격 응답 룰임을 확인하고 URL과 본문 패턴으로 SQL 인젝션, XSS, 경로조작을 구분</span></li>
-                </ul>
-              </li>
-              <li><strong data-lang-en="Results" data-lang-ko="성과">성과</strong>: <span data-lang-en="A normal login returned HTTP 401 without triggering the rule, while a SQL injection request led to HTTP 200, a level 12 alert, and an A03:2021 Injection, CWE-89 report. Six Wazuh samples and eight Python policy tests passed" data-lang-ko="정상 로그인은 HTTP 401로 룰이 발생하지 않았고, SQL 인젝션 요청은 HTTP 200, 레벨 12 경보, A03:2021 Injection, CWE-89 보고서로 이어짐을 실제 요청으로 확인. Wazuh 샘플 6개와 Python 정책 테스트 8개 통과">정상 로그인은 HTTP 401로 룰이 발생하지 않았고, SQL 인젝션 요청은 HTTP 200, 레벨 12 경보, A03:2021 Injection, CWE-89 보고서로 이어짐을 실제 요청으로 확인. Wazuh 샘플 6개와 Python 정책 테스트 8개 통과</span></li>
-              <li><strong data-lang-en="Tech Stack" data-lang-ko="기술 스택">기술 스택</strong>: <span>Docker, nginx, Wazuh, Python, LangChain, LangGraph, Ubuntu 24.04 VM</span></li>
-            </ul>
-            <details class="project-code">
-              <summary data-lang-en="Limits &amp; Next Steps" data-lang-ko="한계와 다음 개선">한계와 다음 개선</summary>
-              <div class="project-note">
-                <ul class="project-narrative-list">
-                  <li><span data-lang-en="This was a personal exercise on a local VM. Alert counts reflect the queried range, not detection accuracy or improvement. HTTP 200 alone is not treated as a successful breach, so success stays unknown." data-lang-ko="로컬 VM에서 진행한 개인 실습이며, 조회 범위의 경보 건수는 탐지 정확도나 성능 개선율을 뜻하지 않습니다. HTTP 200만으로 침해 성공을 단정하지 않고 성공 여부는 unknown으로 유지했습니다.">로컬 VM에서 진행한 개인 실습이며, 조회 범위의 경보 건수는 탐지 정확도나 성능 개선율을 뜻하지 않습니다. HTTP 200만으로 침해 성공을 단정하지 않고 성공 여부는 unknown으로 유지했습니다.</span></li>
-                  <li><span data-lang-en="Next steps are sensitive data masking, deduplication and time window correlation, false positive and negative evaluation, and LLM output validation. Cloud deployment will be added after separate verification." data-lang-ko="다음 개선은 민감정보 마스킹, 중복 제거와 시간창 상관분석, 오탐과 미탐 평가, LLM 출력 검증이며, 클라우드 배포는 별도 검증 후 확장할 계획입니다.">다음 개선은 민감정보 마스킹, 중복 제거와 시간창 상관분석, 오탐과 미탐 평가, LLM 출력 검증이며, 클라우드 배포는 별도 검증 후 확장할 계획입니다.</span></li>
                 </ul>
               </div>
             </details>

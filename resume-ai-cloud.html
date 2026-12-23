@@ -59,7 +59,8 @@
     <div class="row"><span class="label">LANGUAGE:</span> Python, C++, C#, C</div>
     <div class="row"><span class="label">AI:</span> OpenAI API (Tool Calling), LangChain, LangGraph, RAG, Vosk, Google STT/TTS</div>
     <div class="row"><span class="label">BACKEND / INFRA:</span> FastAPI, WebSocket, Docker, nginx, Linux (Ubuntu), GitHub Actions, pytest</div>
-    <div class="row"><span class="label">LEARNING:</span> AWS, Kubernetes, MLOps (SeSAC AI 서비스, 클라우드 과정 수강 중)</div>
+    <div class="row"><span class="label">CLOUD (AWS):</span> Lambda, API Gateway, DynamoDB, Firehose, S3, Athena, Step Functions, EventBridge, Bedrock, EC2, SSM, IAM</div>
+    <div class="row"><span class="label">LEARNING:</span> Kubernetes, MLOps (SeSAC AI 서비스, 클라우드 과정 수강 중)</div>
     <div class="row"><span class="label">GAME / TOOLS:</span> Unity, Unreal Engine, Git</div>
 
     <div class="cols">
@@ -97,6 +98,17 @@
 
     <h2>PROJECTS</h2>
     <div class="project">
+      <div class="entry-head"><span>데이터 파이프라인·AI 에이전트 / 2인팀</span><span>2026.12</span></div>
+      <p class="project-title">Depengs 플레이 데이터 분석과 AI 에이전트 (AWS)</p>
+      <ul>
+        <li>자체 개발 게임의 플레이 이벤트를 API Gateway·Lambda 검증, DynamoDB 조건부 쓰기(재전송 중복 제거), Firehose, 날짜 파티션 S3, Athena로 잇는 서버리스 파이프라인을 구축해 실제 유저 296판·13 PC를 수집</li>
+        <li>Step Functions·EventBridge로 매시간·매일 도는 분석 에이전트를 만들어 플레이 기록과 설문을 종합하고 디스코드와 JSON 계약으로 업데이트 우선순위를 자동 전달 (패배 41%가 2스테이지에 집중됨을 발견)</li>
+        <li>Bedrock 요약이 설문 척도를 정반대로 해석하고 숫자를 지어내는 문제를 계산은 테스트로 고정한 코드, LLM은 문장만 쓰고 사실에 없는 숫자는 폐기하는 구조로 해결</li>
+        <li>18개 페르소나 AI 봇 227판 자동 플레이로 버그 10건 발견, EC2 한 대의 Prometheus·Grafana로 FPS·CPU를 감시하며 열린 포트 0개·SSM 접속·Parameter Store로 키 없이 운영</li>
+      </ul>
+    </div>
+
+    <div class="project">
       <div class="entry-head"><span>AI Agent 개발 / 5인팀</span><span>2026.10</span></div>
       <p class="project-title">JARVIS - 음성·채팅 기반 Windows AI 비서</p>
       <ul>
@@ -104,15 +116,6 @@
         <li>7개 유형 69개 발화 평가 세트와 자동 채점을 구축해 품질을 수치화하고, 현실 발화에서 정확도가 77%로 떨어지는 문제와 '전부 삭제' 오실행 같은 위험 실패를 발견해 개선</li>
         <li>오프라인 Vosk로 호출어만 PC에서 감지하고 이후 명령만 클라우드 STT로 보내는 음성 파이프라인을 구현해 비용과 음성 데이터 외부 전송 최소화</li>
         <li>허용 목록 기반 도구 실행, 질문/실행 의도 분리, 승인 후 설치, CommandPlan/CommandResult 분리로 LLM 출력이 임의 OS 명령이 되지 않도록 설계 (CI 테스트 214개 통과)</li>
-      </ul>
-    </div>
-
-    <div class="project">
-      <div class="entry-head"><span>AI 보안 분석 / 개인 프로젝트</span><span>2026.11</span></div>
-      <p class="project-title">Wazuh 보안 경보 분석과 LangGraph 조사 보고서</p>
-      <ul>
-        <li>Juice Shop 공격 요청을 nginx, Wazuh, Python 규칙 분류, LangGraph 한국어 보고서까지 잇는 파이프라인을 Docker 환경에서 구성하고, 분류와 집계는 코드가 맡고 LLM은 설명만 쓰도록 역할을 분리</li>
-        <li>로그인 POST 본문이 수집되지 않는 원인을 찾아 nginx 본문 로그, JSON 디코더, 커스텀 룰을 추가해 SQL 인젝션 요청이 레벨 12 경보와 A03:2021, CWE-89 보고서로 이어짐을 실제 요청으로 검증 (Wazuh 샘플 6개, Python 정책 테스트 8개 통과)</li>
       </ul>
     </div>
 
